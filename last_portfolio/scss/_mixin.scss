@@ -144,16 +144,11 @@
 @mixin emphasis {
   .emphasis {
     position: relative;
-    display: inline-block;
-    &::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -.15em;
-      width: 100%;
-      height: .65em;
-      background-color: function.rgba-mix(var.$tomato, .2);
-    }
+    display: inline;
+    background-image: linear-gradient(function.rgba-mix(var.$tomato, .2) 0%, function.rgba-mix(var.$tomato, .2) 100%);
+    background-size: 100% 65%;
+    background-repeat: no-repeat;
+    background-position: left bottom -.15em;
   }
 }
 
@@ -168,9 +163,7 @@
   $bor,
   $col) {
   background: $bcolor;
-  -webkit-mask: url($url);
   mask: url($url);
-  -webkit-mask-size: $x1 $y1;
   mask-size: $x1 $y1;
   border: $bor;
   color: $col;

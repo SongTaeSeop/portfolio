@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="js/jquery-3.7.1.min.js"></script>
-    <script src="js/type-hangul.bundle.js"></script>
-    <script src="js/main.js"></script>
-    <link rel="stylesheet" href="css/main.css">
+    <script src="last_portfolio/js/jquery-3.7.1.min.js"></script>
+    <script src="last_portfolio/js/type-hangul.bundle.js"></script>
+    <script src="last_portfolio/js/clipboard.min.js"></script>
+    <script src="last_portfolio/js/main.js"></script>
+    <link rel="stylesheet" href="last_portfolio/css/main.css">
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
     <title>송태섭 포트폴리오</title>
 </head>
@@ -16,7 +17,7 @@
             <div class="wrapper">
                 <div class="bg"></div>
                 <div class="fg">
-                    <div class="photo"><img src="images/visual_bg.jpg" alt="책상 위 노트북과 커피"></div>
+                    <div class="photo"><img src="last_portfolio/images/visual_bg.jpg" alt="책상 위 노트북과 커피"></div>
                     <div class="tit_box">
                         <h1>송태섭의<br>
                             포트폴리오
@@ -27,7 +28,7 @@
                     </div>
                 </div>
                 <span class="bg_tit">PORTFOLIO</span>
-                <span class="scroll">아래로 스크롤</span>
+                <button class="scroll"><span>아래로 스크롤</span></button>
             </div>
         </section>
         <section class="spec">
@@ -96,7 +97,7 @@
             <nav class="local_nav">
                 <ol>
                     <!-- active 클래스로 활성화 -->
-                    <li class="active"><a href="#kahm"><span>한국미술역사관</span></a></li>
+                    <li><a href="#kahm"><span>한국미술역사관</span></a></li>
                     <li><a href="#wholecoffee"><span>홀커피</span></a></li>
                     <li><a href="#cjb"><span>CJB 청주방송</span></a></li>
                 </ol>
@@ -117,18 +118,19 @@
                             <div class="item">
                                 <h3>주요 색상</h3>
                                 <div class="color_list">
-                                    <button data-color="#111111"><span class="sr-only">색상 복사 버튼</span></button>
-                                    <button data-color="#EFEFEF"><span class="sr-only">색상 복사 버튼</span></button>
+                                    <button data-clipboard-text="#111111" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
+                                    <button data-clipboard-text="#EFEFEF"><span class="sr-only">색상 복사 버튼</span></button>
                                 </div>
                             </div>
                             <div class="button-container">
-                                <a href="#none">웹페이지 바로가기</a>
+                                <span class="mask">웹페이지 바로가기</span>
+                                <a href="/kahm/index.html" target="_blank">웹페이지 바로가기</a>
                             </div>
                         </div>
                     </div>
-                    <div class="photo">
-                        <img src="images/showcase_mockup_01.png" alt="한국미술역사관 목업">
-                    </div>
+                    <a href="/kahm/index.html" target="_blank" class="photo">
+                        <img src="last_portfolio/images/showcase_mockup_01.png" alt="한국미술역사관 목업">
+                    </a>
                 </div>
             </div>
             <div id="wholecoffee" class="showcase_item">
@@ -151,19 +153,20 @@
                             <div class="item">
                                 <h3>주요 색상</h3>
                                 <div class="color_list">
-                                    <button data-color="#4B2E26"><span class="sr-only">색상 복사 버튼</span></button>
-                                    <button data-color="#DBCCB3"><span class="sr-only">색상 복사 버튼</span></button>
-                                    <button data-color="#393F31"><span class="sr-only">색상 복사 버튼</span></button>
+                                    <button data-clipboard-text="#4B2E26" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
+                                    <button data-clipboard-text="#F5F2EB"><span class="sr-only">색상 복사 버튼</span></button>
+                                    <button data-clipboard-text="#393F31" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
                                 </div>
                             </div>
                             <div class="button-container">
-                                <a href="#none">웹페이지 바로가기</a>
+                                <span class="mask">웹페이지 바로가기</span>
+                                <a href="/wholecoffee/index.html" target="_blank">웹페이지 바로가기</a>
                             </div>
                         </div>
                     </div>
-                    <div class="photo">
-                        <img src="images/showcase_mockup_02.png" alt="홀커피 목업">
-                    </div>
+                    <a href="/wholecoffee/index.html" target="_blank" class="photo">
+                        <img src="last_portfolio/images/showcase_mockup_02.png" alt="홀커피 목업">
+                    </a>
                 </div>
             </div>
             <div id="cjb" class="showcase_item">
@@ -185,25 +188,39 @@
                             <div class="item">
                                 <h3>주요 색상</h3>
                                 <div class="color_list">
-                                    <button data-color="#00072C"><span class="sr-only">색상 복사 버튼</span></button>
-                                    <button data-color="#003399"><span class="sr-only">색상 복사 버튼</span></button>
-                                    <button data-color="#4239C7"><span class="sr-only">색상 복사 버튼</span></button>
+                                    <button data-clipboard-text="#00072C" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
+                                    <button data-clipboard-text="#003399" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
+                                    <button data-clipboard-text="#4239C7" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
                                 </div>
                             </div>
                             <div class="button-container">
-                                <a href="#none">웹페이지 바로가기</a>
+                                <span class="mask">웹페이지 바로가기</span>
+                                <a href="/cjb/index.html" target="_blank">웹페이지 바로가기</a>
                             </div>
                         </div>
                     </div>
-                    <div class="photo">
-                        <img src="images/showcase_mockup_01.png" alt="한국미술역사관 목업">
-                    </div>
+                    <a href="/cjb/index.html" target="_blank" class="photo">
+                        <img src="last_portfolio/images/showcase_mockup_03.png" alt="한국미술역사관 목업">
+                    </a>
                 </div>
             </div>
 
         </section>
         <section class="thankyou">
-
+            <div class="wrapper">
+                <div class="tit_box">
+                    <strong>THANK YOU!</strong>
+                    <h3>감사합니다!</h3>
+                </div>
+                <div class="contact">
+                    <h3>CONTACT</h3>
+                    <ul>
+                        <li><a href="tel:01076561544">010-7656-1544</a></li>
+                        <li><a href="mailto:xotjq237@gmail.com">xotjq237@gmail.com</a></li>
+                    </ul>
+                </div>
+                <button class="top">TOP</button>
+            </div>
         </section>
     </div>
 </body>

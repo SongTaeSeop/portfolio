@@ -52,7 +52,6 @@ $(document).ready(function() {
     }
     $('.header .gnb ul li a').click(function(e) {
         e.preventDefault();
-        console.log($(this).attr('href'));
         scrollToElement($(this).attr('href'));
     });
 
