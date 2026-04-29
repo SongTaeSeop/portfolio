@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/common.js"></script>
+    <script src="js/main.js"></script>
+    <link rel="shortcut icon" href="favicon.svg" type="image/x-icon">
+    <title>한국미술역사관</title>
+</head>
+<body>
+    <div id="wrap">
+        <header class="header">
+            <div class="wrapper">
+                <div class="left_group">
+                    <h1 class="logo"><a href="index.html"><span class="sr-only">KAHM 한국미술역사관 Korea Art History Museum</span></a></h1>
+                    <div class="gnb">
+                        <!-- PC 메뉴 -->
+                        <nav class="gnb_wrap">
+                            <ul class="depth1">
+                                <li>
+                                    <a href="#none"><span>미술관 소개</span></a>
+                                    <ul class="depth2">
+                                        <li><a href="#none"><span>인사말씀</span></a></li>
+                                        <li><a href="#none"><span>사회공헌</span></a></li>
+                                        <li><a href="#none"><span>공동기관</span></a></li>
+                                        <li><a href="#none"><span>유관기관</span></a></li>
+                                        <li><a href="#none"><span>전시 기록</span></a></li>
+                                        <li><a href="#none"><span>오시는 길</span></a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#none"><span>사립미술관</span></a>
+                                    <ul class="depth2">
+                                        <li><a href="#none"><span>1종 사립미술관</span></a></li>
+                                        <li><a href="#none"><span>2종 사립미술관</span></a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#none"><span>한류작가전</span></a>
+                                    <ul class="depth2">
+                                        <li><a href="#none"><span>그림/사진</span></a></li>
+                                        <li><a href="#none"><span>조각/공예</span></a></li>
+                                        <li><a href="#none"><span>미디어 아트</span></a></li>
+                                        <li><a href="#none"><span>융복합예술</span></a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#none"><span>작품기증관</span></a>
+                                </li>
+                                <li>
+                                    <a href="#none" target="_blank"><span>소식</span></a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                <!-- PC 유틸-->
+                <div class="util">
+                    <button class="search"><span class="sr-only">검색 열기</span></button>
+                    <div class="language_wrap">
+                        <button class="language_open"><span class="sr-only">언어 메뉴 열기</span></button>
+                        <div class="language_list">
+                            <ul>
+                                <li class="active"><a href="#" lang="ko"><span>한국어</span></a></li>
+                                <li><a href="#none" lang="en"><span>English (영어)</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="#none" class="mypage"><span class="sr-only">마이페이지</span></a>
+                    <button class="sitemap_open"><span class="sr-only">전체 메뉴 열기</span></button>
+                </div>
+            </div>
+            <!-- open: sitemap 보여줌 -->
+            <div class="sitemap">
+                <h2><span class="sr-only">전체 메뉴</span></h2>
+                <!-- 모바일 유틸 -->
+                <div class="util_mobile">
+                    <a href="#none" class="mypage"><span class="sr-only">마이페이지</span></a>
+                    <button class="search"><span class="sr-only">검색 열기</span></button>
+                    <div class="language_wrap">
+                        <button class="language_open"><span class="sr-only">언어 메뉴 열기</span></button>
+                        <!-- open: language_list 보여줌 -->
+                        <div class="language_list">
+                            <ul>
+                                <li class="active"><a href="#" lang="ko"><span>한국어</span></a></li>
+                                <li><a href="#none" lang="en"><span>English (영어)</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sitemap_wrap">
+                        <ul class="depth1">
+                            <!-- open: depth2 보여줌 -->
+                            <li class="">
+                                <a href="#none"><span>미술관 소개</span></a>
+                                <ul class="depth2">
+                                    <li><a href="#none"><span>인사말씀</span></a></li>
+                                    <li><a href="#none"><span>사회공헌</span></a></li>
+                                    <li><a href="#none"><span>공동기관</span></a></li>
+                                    <li><a href="#none"><span>유관기관</span></a></li>
+                                    <li><a href="#none"><span>전시 기록</span></a></li>
+                                    <li><a href="#none"><span>오시는 길</span></a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#none"><span>사립미술관</span></a>
+                                <ul class="depth2">
+                                    <li><a href="#none"><span>1종 사립미술관</span></a></li>
+                                    <li><a href="#none"><span>2종 사립미술관</span></a></li>
+                                </ul>
+                            </li>
+                            <li class="">
+                                <a href="#none"><span>한류작가전</span></a>
+                                <ul class="depth2">
+                                    <li><a href="#none"><span>그림/사진</span></a></li>
+                                    <li><a href="#none"><span>조각/공예</span></a></li>
+                                    <li><a href="#none"><span>미디어 아트</span></a></li>
+                                    <li><a href="#none"><span>융복합예술</span></a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#none"><span>작품기증관</span></a>
+                            </li>
+                            <li>
+                                <a href="#none" target="_blank"><span>소식</span></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="sitemap_close"><span class="sr-only">전체 메뉴 닫기</span></button>    
+                </div>
+                <div class="dim"></div>
+            </div>
+        </header>
+
+        <main class="contents">
+
+            <section class="visual">
+                <div class="wrapper">
+                    <div class="tit">
+                        <h2>한국미술역사관</h2>
+                        <p>한국 예술을 영원히 보존하고 세계와 나누다.</p>
+                    </div>         
+                    <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                        <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                            <li class="swiper-slide">
+                                <div class="photo" data-swiper-parallax-opacity="0"><img src="images/main/visual01.jpg" alt="조용문 작품"></div>
+                                <div class="info_box">
+                                    <h3 data-swiper-parallax-opacity="0">조용문 미술관</h3>
+                                    <a href="#none1"><span>작품보기</span></a>
+                                    <p data-swiper-parallax-opacity="0">Image of Map 022-136<br>72.7x60.6cm Mixed Media 4,000,000원</p>
+                                </div>
+                            </li>
+                            <li class="swiper-slide">            
+                                <div class="photo" data-swiper-parallax-opacity="0"><img src="images/main/visual02.jpg" alt="장현숙 작품"></div>
+                                <div class="info_box">
+                                    <h3 data-swiper-parallax-opacity="0">장현숙 미술관</h3>
+                                    <a href="#none2"><span>작품보기</span></a>
+                                    <p data-swiper-parallax-opacity="0">계절의 흔적 - 행복한 나들이-1<br>46x56cm 한지, 분채</p>
+                                </div>
+                            </li>
+                            <li class="swiper-slide"> 
+                                <div class="photo" data-swiper-parallax-opacity="0"><img src="images/main/visual03.jpg" alt="주은화 작품"></div>
+                                <div class="info_box">
+                                    <h3 data-swiper-parallax-opacity="0">주은화 미술관</h3>
+                                    <a href="#none3"><span>작품보기</span></a>
+                                    <p data-swiper-parallax-opacity="0">용(Dragon)<br>29.5x 39.5cm Mixed Media on Canvas 2024</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section class="museum">
+                <h2 class="sr-only">사립미술관</h2>
+                <div class="wrapper">
+                    <!-- tab -->
+                    <div class="tab_wrapper">
+                    <!-- tab list -->
+                        <div class="tab">
+                            <button class="tab-dropdown" title="탭 목록 열기" aria-haspopup="true" aria-expanded="false" aria-label="사립미술관 탭 선택 메뉴" data-event-bound="true">
+                                <span>1종 사립미술관</span>
+                            </button>   
+                            <!-- 모바일) open일 때 표시함 -->
+                            <ul role="tablist" class="">
+                                <li id="first_class" role="tab" aria-selected="true" aria-controls="first_class_museum" class="active">
+                                    <button class="tab-item"><span class="tab-item-name">1종 사립미술관</span><span class="sr-only"> 선택됨</span></button>
+                                </li>
+                                <li id="second_class" role="tab" aria-selected="false" aria-controls="second_class_museum">
+                                    <button class="tab-item"><span class="tab-item-name">2종 사립미술관</span></button>
+                                </li>
+                            </ul>
+                        </div>
+                    <!-- //tab list -->
+
+                    <!-- tab contents -->
+                        <div class="tab-conts">
+                            <div id="first_class_museum" role="tabpanel" aria-labelledby="first_class" class="tab-contents active" data-quick-nav="false">
+                                <div class="txt_box">
+                                    <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                                        <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                                            <li class="swiper-slide">
+                                                <h3 data-swiper-parallax-opacity="0">조용문 미술관</h3>
+                                                <p data-swiper-parallax-opacity="0">"조용문은 골판지라는 마띠에르로 도시와 세상을 그리는 포르멜(formel, 정형) 추상화를 그리는 것이다."</p>
+                                                <span data-swiper-parallax-opacity="0">- 조용문의 작품 세계 : 정형 추상화</span>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                            <li class="swiper-slide">
+                                                <h3 data-swiper-parallax-opacity="0">장현숙 미술관</h3>
+                                                <p data-swiper-parallax-opacity="0">"장현숙은 자연의 본질을 겹겹의 색채로 쌓아 올리며, 내면의 역동적인 생명력을 시각적 명상으로 승화시킨다."</p>
+                                                <span data-swiper-parallax-opacity="0">- 생의 파동, 색채로 빚은 서정적 운율</span>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                            <li class="swiper-slide">
+                                                <h3 data-swiper-parallax-opacity="0">주은화 미술관</h3>
+                                                <p data-swiper-parallax-opacity="0">"자연의 순수함을 간결한 선과 색채로 응축해, 내면의 평온과 생동하는 위로를 전한다."</p>
+                                                <span data-swiper-parallax-opacity="0">- 본질적 서정성이 빚은 안식</span>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="img_box">
+                                    <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                                        <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                                            <li class="swiper-slide">
+                                                <div class="photo_box_wrapper">
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum01.jpg" alt="조용문 미술관 작품 1"></div>
+                                                        <h4>Image of Map 022-136</h4>
+                                                        <span>72.7x60.6cm Mixed Media 4,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum02.jpg" alt="조용문 미술관 작품 2"></div>
+                                                        <h4>Image of Map 022-137</h4>
+                                                        <span>90.9x72.7cm  Mixed Media 6,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum03.jpg" alt="조용문 미술관 작품 3"></div>
+                                                        <h4>Image of Map 022-139</h4>
+                                                        <span>131x162cm Mixed Media 20,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum04.jpg" alt="조용문 미술관 작품 4"></div>
+                                                        <h4>Image of Map 022-145</h4>
+                                                        <span>91x116cm Mixed Media 1,000,000원</span>
+                                                    </div>
+                                                </div>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                            <li class="swiper-slide">
+                                                <div class="photo_box_wrapper">
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum05.jpg" alt="장현숙 미술관 작품 1"></div>
+                                                        <h4>계절의 흔적 - 비단에 수 놓은듯 1</h4>
+                                                        <span>33x47cm 한지, 한국화 물감 500,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum06.jpg" alt="장현숙 미술관 작품 2"></div>
+                                                        <h4>계절의 흔적 - 비단에 수 놓은듯 2</h4>
+                                                        <span>54x42cm 한지, 한국화 물감 1,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum07.jpg" alt="장현숙 미술관 작품 3"></div>
+                                                        <h4>계절의 흔적 - 찬란한 나들이 1</h4>
+                                                        <span>50x70cm 한지, 한국화 물감 1,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum08.jpg" alt="장현숙 미술관 작품 4"></div>
+                                                        <h4>계절의 흔적 - 찬란한 나들이 2</h4>
+                                                        <span>50x70cm 한지, 한국화 물감 1,000,000원</span>
+                                                    </div>
+                                                </div>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                            <li class="swiper-slide">
+                                                <div class="photo_box_wrapper">
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum09.jpg" alt="주은화 미술관 작품 1"></div>
+                                                        <h4>용(Dragon)</h4>
+                                                        <span>29.5x 39.5cm Mixed Media on Canvas 2024</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum10.jpg" alt="주은화 미술관 작품 2"></div>
+                                                        <h4>생명을 잇-다</h4>
+                                                        <span>20x20cm Fiberbord Art 3,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum11.jpg" alt="주은화 미술관 작품 3"></div>
+                                                        <h4>Children's eyes. Mother's eyes</h4>
+                                                        <span>40x90cm 혼합화 6,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum12.jpg" alt="주은화 미술관 작품 4"></div>
+                                                        <h4>일식(日蝕 solar eclipse)과 고인돌 1</h4>
+                                                        <span>40x31cm 아크릴화(Acrylic on Canvas) 3,000,000원</span>
+                                                    </div>
+                                                </div>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="controls_box">
+                                    <div class="navigation">              
+                                        <button type="button" class="prev"><span class="sr-only">이전</span></button>
+                                        <button type="button" class="next"><span class="sr-only">다음</span></button>
+                                    </div>
+                                    <a href="#none" class="more"><span class="sr-only">미술관 </span>더 보기</a>
+                                </div>
+                                <a href="#none" class="more"><span class="sr-only">1종 사립미술관 더 보기</span></a>
+                            </div>
+                            <div id="second_class_museum" role="tabpanel" aria-labelledby="second_class" class="tab-contents" data-quick-nav="false">
+                                <div class="txt_box">
+                                    <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                                        <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                                            <li class="swiper-slide">
+                                                <h3 data-swiper-parallax-opacity="0">강태성 미술관</h3>
+                                                <p data-swiper-parallax-opacity="0">"그의 조각을 이해한다는 건 결국 조각의 생성과 관련지어지는 테두리 안에서의 강 화백이기 때문이다. 다르게 말해서 그의 조각을 이해한다는 건 그를 발견한 단계로부터 시작된다는 뜻이다."</p>
+                                                <span data-swiper-parallax-opacity="0">- 열린 공간 속의 조각미</span>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                            <li class="swiper-slide">
+                                                <h3 data-swiper-parallax-opacity="0">신용덕 미술관</h3>
+                                                <p data-swiper-parallax-opacity="0">"어느 기억이든 현재 안에 과거가 함께 공존하는 것이다. 나는 과거와 마주하고 있다."</p>
+                                                <span data-swiper-parallax-opacity="0">- 맑은 하늘과 꽃향기가 솔솔 나는 어느 봄날 작업실에서</span>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                            <li class="swiper-slide">
+                                                <h3 data-swiper-parallax-opacity="0">조도중 미술관</h3>
+                                                <p data-swiper-parallax-opacity="0">"토양의 미네랄은 그의 작품에 고유한 색상을 부여하고 조명을 받으면 작품이 반짝거리게 하여 절묘한 효과와 인상을 줍니다."</p>
+                                                <span data-swiper-parallax-opacity="0">- 조도중의 작품 세계</span>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="img_box">
+                                    <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                                        <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                                            <li class="swiper-slide">
+                                                <div class="photo_box_wrapper">
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second01.jpg" alt="강태성 미술관 작품 1"></div>
+                                                        <h4>해율</h4>
+                                                        <span>170x150x100cm</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second02.jpg" alt="강태성 미술관 작품 2"></div>
+                                                        <h4>해율</h4>
+                                                        <span>170x150x100cm</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second03.jpg" alt="강태성 미술관 작품 3"></div>
+                                                        <h4>해율</h4>
+                                                        <span>170x150x100cm</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second04.jpg" alt="강태성 미술관 작품 4"></div>
+                                                        <h4>花郎武像</h4>
+                                                        <span>420x290x290cm 화강암 1982 육군사관학교 소장</span>
+                                                    </div>
+                                                </div>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                            <li class="swiper-slide">
+                                                <div class="photo_box_wrapper">
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second05.jpg" alt="신용덕 미술관 작품 1"></div>
+                                                        <h4>퍼즐일구오ll-2021-120-1</h4>
+                                                        <span>193.9x130.3cm(f) Oil on Canvas 18,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second06.jpg" alt="신용덕 미술관 작품 2"></div>
+                                                        <h4>퍼즐일구오ll-2021-60-3</h4>
+                                                        <span>130.0x97.0cm(f) Oil on Canvas 9,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second07.jpg" alt="신용덕 미술관 작품 3"></div>
+                                                        <h4>퍼즐일구오ll-2021-60-2</h4>
+                                                        <span>130.0x97.0cm(f) Oil on Canvas 9,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second08.jpg" alt="신용덕 미술관 작품 4"></div>
+                                                        <h4>퍼즐일구오ll-2021-15-1</h4>
+                                                        <span>65.1x53.0cm(f) Oil on Canvas 3,000,000원</span>
+                                                    </div>
+                                                </div>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                            <li class="swiper-slide">
+                                                <div class="photo_box_wrapper">
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second09.jpg" alt="조도중 미술관 작품 1"></div>
+                                                        <h4>knar</h4>
+                                                        <span>45.6x38cm Soil on Canvas 4,800,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second10.jpg" alt="조도중 미술관 작품 2"></div>
+                                                        <h4>knar</h4>
+                                                        <span>65x53cm Soil on Canvas 9,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second11.jpg" alt="조도중 미술관 작품 3"></div>
+                                                        <h4>knar chorus1</h4>
+                                                        <span>73x91cm  Soil on Canvas, 세라믹페인트 혼합 18,000,000원</span>
+                                                    </div>
+                                                    <div class="photo_box">
+                                                        <div class="photo"><img src="images/main/museum_second12.jpg" alt="조도중 미술관 작품 4"></div>
+                                                        <h4>knar</h4>
+                                                        <span>45.5x53.3cm Soil on Canvas, 세라믹페인트 혼합 6,000,000원</span>
+                                                    </div>
+                                                </div>
+                                            </li> <!-- 팝업 요소들 (div로 해도 상관없음)-->
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="controls_box">
+                                    <div class="navigation">              
+                                        <button type="button" class="prev"><span class="sr-only">이전</span></button>
+                                        <button type="button" class="next"><span class="sr-only">다음</span></button>
+                                    </div>
+                                    <a href="#none" class="more"><span class="sr-only">미술관 </span>더 보기</a>
+                                </div>
+                                <a href="#none" class="more"><span class="sr-only">2종 사립미술관 더 보기</span></a>
+                            </div>
+                        </div>
+                    <!-- //tab contents -->
+                    </div>
+                    <!-- //tab -->
+                </div>
+            </section>
+            <section class="artist">
+                <div class="wrapper">
+                    <h2>한류스타 작가전</h2>
+                    <p>7개 전문 기관이 함께 기획한 한류 스타 작가들의 순회 개인전을 디지털 공간에서 생생하게 만나보실 수 있습니다.</p>
+                    <div class="tab_wrapper">
+                        <div class="tab">
+                            <button class="tab-dropdown" title="탭 목록 열기" aria-haspopup="true" aria-expanded="false" aria-label="한류스타 작가전 탭 선택 메뉴" data-event-bound="true">
+                                <span>그림/사진</span>
+                            </button>   
+                            <!-- 모바일) open일 때 표시함 -->
+                            <ul role="tablist" class="">
+                                <li id="picture" role="tab" aria-selected="true" aria-controls="picture_artist" class="active">
+                                    <button class="tab-item"><span class="tab-item-name">그림/사진</span><span class="sr-only"> 선택됨</span></button>
+                                </li>
+                                <li id="statue" role="tab" aria-selected="false" aria-controls="statue_artist">
+                                    <button class="tab-item"><span class="tab-item-name">조각/공예</span></button>
+                                </li>
+                                <li id="media_art" role="tab" aria-selected="false" aria-controls="media_art_artist">
+                                    <button class="tab-item"><span class="tab-item-name">미디어 아트</span></button>
+                                </li>
+                                <li id="mixed_art" role="tab" aria-selected="false" aria-controls="mixed_art_artist">
+                                    <button class="tab-item"><span class="tab-item-name">융복합예술</span></button>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="tab-conts">
+                            <h3 class="sr-only">작품 소개</h3>
+                            <div id="picture_artist" role="tabpanel" aria-labelledby="picture" class="tab-contents active" data-quick-nav="false">
+                                <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                                    <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_picture_01.jpg" alt="신동희 작품"></div>
+                                                <h4>신동희</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">신동희</strong><span>정의의 여신</span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_picture_02.jpg" alt="김은미 작품"></div>
+                                                <h4>김은미</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">김은미</strong><span>축제~환희</span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_picture_03.jpg" alt="김문환 작품"></div>
+                                                <h4>김문환</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">김문환</strong><span>자식을 보호하고 있는 매혹적인 백련</span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                    <div class="swiper-pagination"></div>
+                                </div>
+                                <a href="#none" class="more"><span class="sr-only">그림/사진 더 보기</span> <span aria-hidden="true">더 보기</span></a>
+                            </div>
+                            <div id="statue_artist" role="tabpanel" aria-labelledby="statue" class="tab-contents" data-quick-nav="false">
+                                <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                                    <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_statue_01.jpg" alt="오정숙 작품"></div>
+                                                <h4>오정숙</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">오정숙</strong><span>섬-구름과 나무</span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_statue_02.jpg" alt="조순영 작품"></div>
+                                                <h4>조순영</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">조순영</strong><span>말</span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_statue_03.jpg" alt="조나영 작품"></div>
+                                                <h4>조나영</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">조나영</strong><span>바다 무드등</span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                    <div class="swiper-pagination"></div>
+                                </div>
+                                <a href="#none" class="more"><span class="sr-only">조각/공예 더 보기</span> <span aria-hidden="true">더 보기</span></a>
+                                    
+                            </div>
+                            <div id="media_art_artist" role="tabpanel" aria-labelledby="media_art" class="tab-contents" data-quick-nav="false">
+                                <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                                    <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_media_art_01.jpg" alt="김용성 작품"></div>
+                                                <h4>김용성</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">김용성</strong><span>봄을 그리다</span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_media_art_02.jpg" alt="조완희 작품"></div>
+                                                <h4>조완희</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">조완희</strong><span>자작나무 숲 - 봄 </span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_media_art_03.jpg" alt="박인숙 작품"></div>
+                                                <h4>박인숙</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">박인숙</strong><span>가려진 나무 사이로 언뜻 보이는 순록의 목덜미는 고독함, 그 자체</span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                    <div class="swiper-pagination"></div>
+                                </div>
+                                <a href="#none" class="more"><span class="sr-only">미디어 아트 더 보기</span> <span aria-hidden="true">더 보기</span></a>
+
+                            </div>
+                            <div id="mixed_art_artist" role="tabpanel" aria-labelledby="mixed_art" class="tab-contents" data-quick-nav="false">
+                                <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                                    <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_mixed_art_01.jpg" alt="김현정 작품"></div>
+                                                <h4>김현정</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">김현정</strong><span>&lt;무한대&gt;</span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_mixed_art_02.jpg" alt="노상용 작품"></div>
+                                                <h4>노상용</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">노상용</strong><span>옷걸이 달력</span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="swiper-slide">
+                                            <a href="#none" class="photo_box">
+                                                <div class="photo"><img src="images/main/artist_mixed_art_03.jpg" alt="정환희 작품"></div>
+                                                <h4>정환희</h4>
+                                                <div class="txt_box">
+                                                    <div class="left"><strong aria-hidden="true">정환희</strong><span>맥주는 시원해</span></div>
+                                                    <span class="right">작품 더 보기</span>
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                    <div class="swiper-pagination"></div>
+                                </div>
+                                <a href="#none" class="more"><span class="sr-only">융복합예술 더 보기</span> <span aria-hidden="true">더 보기</span></a>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+            <section class="news">
+                <div class="wrapper">
+                    <h2>공지사항</h2>
+
+                    <div class="contents-wrapper">
+                        <div class="news_box">
+                            <div class="list">
+                                <ul>
+                                    <li>
+                                        <a href="#none"><h3>2025 한국미술진흥원 연말대상 수상자 발표</h3><span>2026/02/28</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="#none"><h3>2026 패션과 미술의 화려한 만남전</h3><span>2026/01/29</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="#none"><h3>2026 한국미술진흥원 특별기획전 및 회원가입</h3><span>2026/01/19</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="#none"><h3>2025 건축과 미술의 화려한 만남전</h3><span>2026/01/08</span></a>
+                                    </li>
+                                    <li>
+                                        <a href="#none"><h3>2026년 『예술인 국민연금 보험료 지원』 사업 공고</h3><span>2025/12/28</span></a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <a href="#none" class="more"><span class="sr-only">뉴스 더 보기</span></a>
+                        </div>
+                        <div class="promotion_box">
+                            <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                                <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                                    <li class="swiper-slide bg1">
+                                        <a href="#none">
+                                            <div class="txt_box">
+                                                <h3>예술 영감의 시작, <br>
+                                                    실시간 전시·공모 소식은 <br class="no-pc">
+                                                    국가예술방송
+                                                </h3>
+                                                <span>바로가기</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="swiper-slide bg2">
+                                        <a href="#none">
+                                            <div class="txt_box">
+                                                <h3>예술가 성장의 파트너, <br>
+                                                    공모전과 지원사업은 <br class="no-pc">
+                                                    카파뉴스
+                                                </h3>
+                                                <span>바로가기</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="swiper-slide bg3">
+                                        <a href="#none">
+                                            <div class="txt_box">
+                                                <h3>품격 있는 예술 소식과 <br>
+                                                    최신 뉴스, <br class="no-pc">
+                                                    한국종합방송
+                                                </h3>
+                                                <span>바로가기</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                                <div class="controls_box">
+                                    <div class="left">
+                                        <div class="pagination"></div>  <!-- 컨트롤 요소는 swiper 안에 배치-->
+                                    </div>
+                                    <div class="right">
+                                        <button class="stop"><span class="sr-only">정지</span></button>
+                                        <button class="play"><span class="sr-only">재생</span></button>
+                                        <button class="prev"><span class="sr-only">이전</span></button>
+                                        <button class="next"><span class="sr-only">다음</span></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </section>
+            <section class="donation">
+                <div class="wrapper">
+                    <h2 class="sr-only">작품 기증관</h2>
+                    <strong>Donate your art, <br>protect your history.</strong>
+                    <h3>개인의 창작 기록을 체계적으로 관리하여 <br>예술적 가치를 오래도록 지켜드립니다.</h3>
+                    <div class="btn_wrap">
+                        <a href="#none" class="donation_hall">
+                            <span>작품 기증관</span>
+                        </a>
+                        <a href="#none" class="request">
+                            <span>기증 신청</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="wrapper">
+                <div class="logo">
+                    <img src="images/common/logo_w.svg" alt="KAHM 한국미술역사관 Korea Art History Museum">
+                </div>
+                
+                <div class="f_nav">
+                    <ul>
+                        <li class="privacy"><a href="#none"><span>개인정보처리방침</span></a></li>
+                        <li><a href="#none"><span>이용약관</span></a></li>
+                        <li><a href="#none"><span>이메일주소무단수집거부</span></a></li>
+                        <li><a href="#none"><span>YouTube</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="family_site">
+                    <button id="family_site_toggle" class="tab-dropdown" title="연관 사이트 목록 열기" aria-haspopup="true" aria-expanded="false" aria-label="연관 사이트" data-event-bound="true">
+                        <span>FAMILY SITE</span>
+                    </button>   
+                    <!-- 모바일) open일 때 표시함 -->
+                    <ul role="menu" aria-labelledby="family_site_toggle">
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>한국미술진흥원</span></a>
+                        </li>
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>한국미술감정위원회</span></a>
+                        </li>
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>갤럭시빌리지</span></a>
+                        </li>
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>해외교류작가회</span></a>
+                        </li>
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>후암아트센터</span></a>
+                        </li>
+
+                        
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>후암아트샵</span></a>
+                        </li>
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>한국아트테크</span></a>
+                        </li>
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>한국조각복원센터</span></a>
+                        </li>
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>한국영재발굴재단</span></a>
+                        </li>
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>국가문화발전위원회</span></a>
+                        </li>
+
+                        
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>국가예술방송</span></a>
+                        </li>
+                        <li>
+                            <a role="menuitem" href="https://kapanews.net/" target="_blank"><span>카파뉴스</span></a>
+                        </li>
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>한국종합방송</span></a>
+                        </li>
+                        <li>
+                            <a role="menuitem" href="https://www.kapatv.net/" target="_blank"><span>카파옥션</span></a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="f_info">
+                    <span>상호 : 한국미술진흥원 부설 한국미술역사관</span>
+                    <span>대표 : 김순옥</span><br>
+                    <address>서울시 마포구 공덕동 467 (마포대로 109)롯데캐슬 프레지던트 O-1604호</address><br>
+                    <span>TEL. 02-703-1645, 02-703-1643, 02-703-1642</span>
+                    <span>Email : <a href="mailto:art@kahm.kr">art@kahm.kr</a></span><br>
+                    <span>사업자등록번호 : 107-31-71377</span>
+                    <span>통신판매 : 2020-서울마포-2876</span>
+                </div>
+                <span class="copyright">
+                    © Korea Art History Museum. All Rights Reserved.<br>
+                    본 사이트에 게재된 모든 창작물‌과 내용은 문화체육관광부 저작권법의 보호를 받으며, 무단전재 및 재배포를 금합니다.
+                </span> 
+                
+
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

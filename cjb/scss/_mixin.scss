@@ -1,0 +1,170 @@
+@use "var";
+@use "function";
+
+@mixin wrapper {
+  width: var.$wrapper-w;
+  margin: 0 auto;
+  
+  @media screen and (max-width:1248px) { /* 1200 + 24 + 24 */
+    width: auto;
+    margin: 0 24px;
+  }
+  
+  @media screen and (max-width:768px) {
+    margin: 0 16px;
+  }
+}
+
+@mixin bg($name, $color: #222) {
+  background: url(function.img($name)) $color no-repeat center center / cover;
+}
+
+@mixin change_img($name) {
+  background-image: url(function.img($name));
+}
+
+@mixin icon($name) {
+  background: url(function.img($name)) no-repeat center center / contain;
+}
+
+@mixin icon-svg($size) {
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: $size;
+}
+
+@mixin pc-only($display: block, $breakpoint: 1024px) {
+  display: $display;
+  @media screen and (max-width: $breakpoint) {
+      display: none;
+  }
+}
+
+@mixin mobile-only($display: block, $breakpoint: 1024px) {
+  display: none;
+  @media screen and (max-width: $breakpoint) {
+      display: $display;
+  }
+}
+
+@mixin pos($lr: left, $lr-pos: 0, $tb: top, $tb-pos: 0) {
+  #{$lr}: $lr-pos;
+  #{$tb}: $tb-pos;
+}
+
+@mixin header {
+  position: fixed;
+  @include pos(left, 0, top, 0);
+  width: 100%;
+  height: var.$header-h;
+  z-index: 100;
+}
+
+@mixin flex-justify($justify-content: space-between, $align: center) {
+  display: flex;
+  justify-content: $justify-content;
+  align-items: $align;
+}
+
+@mixin grid-justify($justify-content: space-between, $align: center, $count) {
+  display: grid;
+  grid-template-columns: repeat($count, 1fr);
+  justify-content: $justify-content;
+  align-items: $align;
+}
+
+
+@mixin border($color: var.$color-tit) {
+  border-style: solid;
+  border-color: $color;
+}
+
+@mixin title {
+  margin: 0 0 function.clamping(60, 73, 1024, 1px) 0;
+  .subtit {
+    font-size: var.$size-level6;
+    color: var.$emphasis;
+    margin: 0 0 3px 0;
+  }
+
+  h2 {
+    font-size: var.$size-level1;
+    font-weight: var.$weight-bold;
+    line-height: var.$line-height-tit;
+    color: var.$color-tit;
+  }
+}
+
+@mixin photo_img($object-fit:cover) {
+  width: 100%;
+  height: 100%;
+  object-fit: $object-fit;
+  vertical-align: top;
+}
+
+
+@mixin skip-link {
+  position: fixed;
+  display: block;
+  left: 0;
+  top: 0;
+  z-index: 100;
+  background-color: var.$color-tit;
+  color: var.$white;
+  width: 100%;
+  height: 2em;
+  text-align: center;
+  padding-top: .25em;
+  opacity: 0;
+  pointer-events: none;
+  &:focus {
+      opacity: 1;
+  }
+}
+
+@mixin flex-gap($divider: 1) {
+  gap: calc(var.$gap / $divider);
+  @media screen and (max-width:1024px) {
+    gap: calc(var.$gap_mobile / $divider);
+  }
+}
+
+@mixin one-liner {
+  white-space: nowrap;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+}
+
+@mixin bar($height: 4px) {
+  height: 4px;
+  background-color: rgba(255, 255, 255, .2);
+  border-radius: 100vh;
+}
+
+@mixin gauge($gauge-width: 40%) {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: $gauge-width;
+  height: 100%;
+  border-radius: 100vh;
+}
+
+@mixin photo_thumbnail_after {
+  content: "";
+  position: absolute;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background-color: function.rgba-mix(var.$color-tit, .8);
+  background-image: var.$icon-play;
+  @include icon-svg(10px);
+}
+
+@mixin line-clamp($line-count, $line-height: var.$line-height-normal) {
+  max-height: calc($line-count * 1em * $line-height);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: $line-count;
+  overflow-y: hidden;
+}

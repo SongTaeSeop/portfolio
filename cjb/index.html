@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <script src="js/main.js"></script>
+    <script src="js/layout.js"></script>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>CJB 청주방송</title>
+</head>
+<body>
+    <div class="skip-link">
+        <a href="#main">본문 바로가기</a>
+    </div>
+    <div class="cursor">
+        <div class="arrow left"></div>
+        <span>드래그</span>
+        <div class="arrow right"></div>
+    </div>
+    <!-- 스크롤을 내리면 scroll 상태-->
+    <!-- open 클래스로 sitemap_wrap 열기 -->
+    <header class="header">
+        <div class="wrapper wrapper_header">
+            <div class="left">
+                <h1 class="logo">
+                    <a href="index.html"><span class="sr-only">CJB 청주방송</span></a>
+                </h1>
+                <nav class="gnb">                        
+                    <!-- PC 전용 -->
+                    <button class="sitemap_open"><span class="sr-only">전체 메뉴 열기</span></button>
+                    <ul>
+                        <li class="onair"><a href="#none"><span>ON AIR</span></a></li>
+                        <li><a href="#none"><span>뉴스</span></a></li>
+                        <li><a href="#none"><span>프로그램</span></a></li>
+                        <li><a href="#none"><span>라디오</span></a></li>
+                        <li><a href="#none"><span>공지 및 행사</span></a></li>
+                        <li><a href="#none"><span>시청자 의견</span></a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="right">
+                <div class="util">
+                    <div class="weather partial_cloud"><span>24.0℃</span></div>
+                    <button class="search"><span class="sr-only">검색창 열기</span></button>
+                    <button class="login"><span class="sr-only">로그인</span></button>
+                </div>
+            </div>
+        </div>
+        <div class="wrapper">
+            <div class="sitemap_wrap">
+                <div class="sitemap_box">
+                    <h2>사이트맵</h2>
+                    <ul class="depth1">
+                        <li class="onair">
+                            <a href="#none"><span>ON AIR</span></a>
+                        </li>
+                        
+                        <!-- 모바일) open 클래스로 열기 -->
+                        <li>
+                            <a href="#none"><span>뉴스</span></a>
+                            
+                            <ul class="depth2">
+                                <li><a href="#none"><span>최신 뉴스</span></a></li>
+                                <li><a href="#none"><span>다시보기</span></a></li>
+                                <li><a href="#none"><span>뉴스 제보</span></a></li>
+                                <li><a href="#none"><span>뉴스 검색</span></a></li>
+                                <li><a href="#none"><span>CJB 기자/아나운서</span></a></li>
+                                <li><a href="#none"><span>언론윤리강령</span></a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#none"><span>프로그램</span></a>
+                            <ul class="depth2">
+                                <li><a href="#none"><span>다시보기</span></a></li>
+                                <li><a href="#none"><span>종/방영 프로그램</span></a></li>
+                                <li><a href="#none"><span>특집 프로그램</span></a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#none"><span>라디오</span></a>
+                            <ul class="depth2">
+                                <li><a href="#none"><span>Live</span></a></li>
+                                <li><a href="#none"><span>사연 신청</span></a></li>
+                                <li><a href="#none"><span>선곡 기록</span></a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#none"><span>공지 및 행사</span></a>
+                            <ul class="depth2">
+                                <li><a href="#none"><span>공지사항</span></a></li>
+                                <li><a href="#none"><span>CJB 모집안내</span></a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#none"><span>시청자 의견</span></a>
+                            <ul class="depth2">
+                                <li><a href="#none"><span>의견 보내기</span></a></li>
+                                <li><a href="#none"><span>의견 게시판</span></a></li>
+                                <li><a href="#none"><span>고충처리</span></a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#none"><span>정보공개</span></a>
+                            <ul class="depth2">
+                                <li><a href="#none"><span>시청자 위원회</span></a></li>
+                                <li><a href="#none"><span>의견 접수 현황</span></a></li>
+                                <li><a href="#none"><span>고충처리 접수 현황</span></a></li>
+                                <li><a href="#none"><span>시청자 평가원 의견 활용 현황</span></a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div class="util">
+                    <div class="weather partial_cloud"><span>24.0℃</span></div>
+                    <button class="search"><span class="sr-only">검색창 열기</span></button>
+                    <button class="login"><span class="sr-only">로그인</span></button>
+                    <button class="sitemap_close"><span class="sr-only">전체 메뉴 닫기</span></button>
+                </div>
+            </div>
+        </div>
+        <div class="dim"></div>
+       
+    </header>
+    
+    <main id="main" class="contents">
+        <section class="visual">
+            <h2 class="sr-only">팝업</h2>
+            <div class="swiper_box">
+                <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                    <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                        <li class="swiper-slide bg1">
+                            <div class="wrapper">
+                                <strong>충북의 소식을 전합니다</strong>
+                                <h3><img src="images/main/cjg_w.svg" alt="CJB">8시 뉴스</h3>
+                                <span>저녁 20:35</span>
+                            </div>
+                        </li>
+                        <li class="swiper-slide bg2">
+                            <div class="wrapper">
+                                <strong>충북 지역의 새로운 소식과 알찬 정보</strong>
+                                <h3><img src="images/main/cjg_w.svg" alt="CJB">모닝와이드</h3>
+                                <span>목, 금 아침 7:50</span>
+                            </div>
+                        </li>
+                        <li class="swiper-slide bg3">
+                            <div class="wrapper">
+                                <strong>한 시대를 주름잡은 그때 그 노래</strong>
+                                <h3>전국 TOP10 가요쇼</h3>
+                                <span>토요일 오전 11:00</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="ctrl">
+                    <div class="wrapper">
+                        <div class="swiper-pagination"></div>
+                        <button class="stop"><span class="sr-only">일시정지</span></button>
+                        <button class="play"><span class="sr-only">재생</span></button>
+                    </div>
+                </div>
+            </div>
+            <div class="onair_box">
+                    <div class="wrapper">    
+                        <div class="tab_wrapper">
+                            <div class="tab">
+                                <ul role="tablist">
+                                    <li id="tv" role="tab" aria-selected="true" aria-controls="tv_onair" class="active">
+                                        <button class="tab-item"><span class="tab-item-name">TV</span><span class="sr-only"> 선택됨</span></button>
+                                    </li>
+                                    <li id="radio" role="tab" aria-selected="false" aria-controls="radio_onair">
+                                        <button class="tab-item"><span class="tab-item-name">라디오</span></button>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="tab-conts">
+                                <div id="tv_onair" role="tabpanel" aria-labelledby="tv" class="tab-contents active" data-quick-nav="false">
+                                    <div class="now_circle"><span>NOW</span></div>
+                                    <ul>
+                                        <li class="program_box now">
+                                            <a href="#none" class="txt_box">
+                                                <strong class="program_time"><span>20:35 - 21:00</span></strong>
+                                                <h4><span>CJB 8시 뉴스</span></h4>
+                                            </a>
+                                            <div class="bar"><div class="gauge"></div></div>
+                                        </li>
+                                        <li class="program_box">
+                                            <div class="txt_box">
+                                                <strong class="program_time"><span>21:00 - 22:15</span></strong>
+                                                <h4><span>틈만 나면,</span></h4>
+                                            </div>
+                                            <div class="bar"><div class="gauge"></div></div>
+                                        </li>
+                                        <li class="program_box">
+                                            <div class="txt_box">
+                                                <strong class="program_time"><span>22:15 - 23:45</span></strong>
+                                                <h4><span>신이랑 법률사무소[재]</span></h4>
+                                            </div>
+                                            <div class="bar"><div class="gauge"></div></div>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div id="radio_onair" role="tabpanel" aria-labelledby="radio" class="tab-contents" data-quick-nav="false">
+                                    <div class="now_circle"><span>NOW</span></div>
+                                    <ul>
+                                        <li class="program_box now">
+                                            <a href="#none" class="txt_box">
+                                                <strong class="program_time"><span>20:35 - 21:00</span></strong>
+                                                <h4><span>CJB 8시 뉴스</span></h4>
+                                            </a>
+                                            <div class="bar"><div class="gauge"></div></div>
+                                        </li>
+                                        <li class="program_box">
+                                            <div class="txt_box">
+                                                <strong class="program_time"><span>21:00 - 22:15</span></strong>
+                                                <h4><span>틈만 나면,</span></h4>
+                                            </div>
+                                            <div class="bar"><div class="gauge"></div></div>
+                                        </li>
+                                        <li class="program_box">
+                                            <div class="txt_box">
+                                                <strong class="program_time"><span>22:15 - 23:45</span></strong>
+                                                <h4><span>신이랑 법률사무소[재]</span></h4>
+                                            </div>
+                                            <div class="bar"><div class="gauge"></div></div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                
+            </div>
+            <div class="scroll_down">
+                <span class="arrow first"></span>
+                <span class="arrow second"></span>
+            </div>
+        </section>
+        <section class="news">
+            <div class="wrapper">
+                <div class="tit_box" data-aos="fade-up" data-aos-anchor-placement="top-center">
+                    <strong class="subtit">NEWS</strong>
+                    <h2>오늘의 충북 뉴스</h2>
+                </div>
+                <div class="contents_box" data-aos="fade-up" data-aos-delay="150" data-aos-anchor-placement="top-center">
+                    <div class="tab">
+                        <ul role="tablist">
+                            <li id="main_news" role="tab" aria-selected="true" aria-controls="main_news_contents" class="active">
+                                <button class="tab-item"><span class="tab-item-name">주요 뉴스</span><span class="sr-only"> 선택됨</span></button>
+                            </li>
+                            <li id="deep_report" role="tab" aria-selected="false" aria-controls="deep_report_contents">
+                                <button class="tab-item"><span class="tab-item-name">더 세종</span></button>
+                            </li>
+                            <li id="politic" role="tab" aria-selected="false" aria-controls="politic_contents">
+                                <button class="tab-item"><span class="tab-item-name">정치</span></button>
+                            </li>
+                            <li id="economy" role="tab" aria-selected="false" aria-controls="economy_contents">
+                                <button class="tab-item"><span class="tab-item-name">경제</span></button>
+                            </li>
+                            <li id="social" role="tab" aria-selected="false" aria-controls="social_contents">
+                                <button class="tab-item"><span class="tab-item-name">사회</span></button>
+                            </li>
+                            <li id="breaking" role="tab" aria-selected="false" aria-controls="breaking_contents">
+                                <button class="tab-item"><span class="tab-item-name">속보</span></button>
+                            </li>
+                            <li id="outdate" role="tab" aria-selected="false" aria-controls="outdate_contents">
+                                <button class="tab-item"><span class="tab-item-name">지난 뉴스</span></button>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-conts">
+                        <div id="main_news_contents" role="tabpanel" aria-labelledby="main_news" class="tab-contents active" data-quick-nav="false">
+                            <ul>
+                                <li class="primary">
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_01.jpg" alt="국힘, 단체장 경선 속도..민주, 경선 내홍 지속"></div>
+                                        <div class="txt_box">
+                                            <h3>국힘, 단체장 경선 속도..민주, 경선 내홍 지속</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_02.jpg" alt="음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사"></div>
+                                        <div class="txt_box">
+                                            <h3>음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_03.jpg" alt="청주시선 가입자 늘어"></div>
+                                        <div class="txt_box">
+                                            <h3>청주시선 가입자 늘어</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_04.jpg" alt="지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령"></div>
+                                        <div class="txt_box">
+                                            <h3>지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo"><img src="images/main/news_05.jpg" alt="종전 협상 기대 속 코스피, 6100선 상승 출발"></div>
+                                        <div class="txt_box">
+                                            <h3>종전 협상 기대 속 코스피, 6100선 상승 출발</h3>
+                                            <span class="time">2026-04-16</span>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div id="deep_report_contents" role="tabpanel" aria-labelledby="deep_report" class="tab-contents" data-quick-nav="false">
+                            <ul>
+                                <li class="primary">
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_01.jpg" alt="국힘, 단체장 경선 속도..민주, 경선 내홍 지속"></div>
+                                        <div class="txt_box">
+                                            <h3>국힘, 단체장 경선 속도..민주, 경선 내홍 지속</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_02.jpg" alt="음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사"></div>
+                                        <div class="txt_box">
+                                            <h3>음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_03.jpg" alt="청주시선 가입자 늘어"></div>
+                                        <div class="txt_box">
+                                            <h3>청주시선 가입자 늘어</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_04.jpg" alt="지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령"></div>
+                                        <div class="txt_box">
+                                            <h3>지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo"><img src="images/main/news_05.jpg" alt="종전 협상 기대 속 코스피, 6100선 상승 출발"></div>
+                                        <div class="txt_box">
+                                            <h3>종전 협상 기대 속 코스피, 6100선 상승 출발</h3>
+                                            <span class="time">2026-04-16</span>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div id="politic_contents" role="tabpanel" aria-labelledby="politic" class="tab-contents" data-quick-nav="false">
+                            <ul>
+                                <li class="primary">
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_01.jpg" alt="국힘, 단체장 경선 속도..민주, 경선 내홍 지속"></div>
+                                        <div class="txt_box">
+                                            <h3>국힘, 단체장 경선 속도..민주, 경선 내홍 지속</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_02.jpg" alt="음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사"></div>
+                                        <div class="txt_box">
+                                            <h3>음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_03.jpg" alt="청주시선 가입자 늘어"></div>
+                                        <div class="txt_box">
+                                            <h3>청주시선 가입자 늘어</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_04.jpg" alt="지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령"></div>
+                                        <div class="txt_box">
+                                            <h3>지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo"><img src="images/main/news_05.jpg" alt="종전 협상 기대 속 코스피, 6100선 상승 출발"></div>
+                                        <div class="txt_box">
+                                            <h3>종전 협상 기대 속 코스피, 6100선 상승 출발</h3>
+                                            <span class="time">2026-04-16</span>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div id="economy_contents" role="tabpanel" aria-labelledby="economy" class="tab-contents" data-quick-nav="false">
+                            <ul>
+                                <li class="primary">
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_01.jpg" alt="국힘, 단체장 경선 속도..민주, 경선 내홍 지속"></div>
+                                        <div class="txt_box">
+                                            <h3>국힘, 단체장 경선 속도..민주, 경선 내홍 지속</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_02.jpg" alt="음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사"></div>
+                                        <div class="txt_box">
+                                            <h3>음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_03.jpg" alt="청주시선 가입자 늘어"></div>
+                                        <div class="txt_box">
+                                            <h3>청주시선 가입자 늘어</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_04.jpg" alt="지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령"></div>
+                                        <div class="txt_box">
+                                            <h3>지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo"><img src="images/main/news_05.jpg" alt="종전 협상 기대 속 코스피, 6100선 상승 출발"></div>
+                                        <div class="txt_box">
+                                            <h3>종전 협상 기대 속 코스피, 6100선 상승 출발</h3>
+                                            <span class="time">2026-04-16</span>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div id="social_contents" role="tabpanel" aria-labelledby="social" class="tab-contents" data-quick-nav="false">
+                            <ul>
+                                <li class="primary">
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_01.jpg" alt="국힘, 단체장 경선 속도..민주, 경선 내홍 지속"></div>
+                                        <div class="txt_box">
+                                            <h3>국힘, 단체장 경선 속도..민주, 경선 내홍 지속</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_02.jpg" alt="음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사"></div>
+                                        <div class="txt_box">
+                                            <h3>음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_03.jpg" alt="청주시선 가입자 늘어"></div>
+                                        <div class="txt_box">
+                                            <h3>청주시선 가입자 늘어</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_04.jpg" alt="지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령"></div>
+                                        <div class="txt_box">
+                                            <h3>지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo"><img src="images/main/news_05.jpg" alt="종전 협상 기대 속 코스피, 6100선 상승 출발"></div>
+                                        <div class="txt_box">
+                                            <h3>종전 협상 기대 속 코스피, 6100선 상승 출발</h3>
+                                            <span class="time">2026-04-16</span>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div id="breaking_contents" role="tabpanel" aria-labelledby="breaking" class="tab-contents" data-quick-nav="false">
+                            <ul>
+                                <li class="primary">
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_01.jpg" alt="국힘, 단체장 경선 속도..민주, 경선 내홍 지속"></div>
+                                        <div class="txt_box">
+                                            <h3>국힘, 단체장 경선 속도..민주, 경선 내홍 지속</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_02.jpg" alt="음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사"></div>
+                                        <div class="txt_box">
+                                            <h3>음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_03.jpg" alt="청주시선 가입자 늘어"></div>
+                                        <div class="txt_box">
+                                            <h3>청주시선 가입자 늘어</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_04.jpg" alt="지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령"></div>
+                                        <div class="txt_box">
+                                            <h3>지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo"><img src="images/main/news_05.jpg" alt="종전 협상 기대 속 코스피, 6100선 상승 출발"></div>
+                                        <div class="txt_box">
+                                            <h3>종전 협상 기대 속 코스피, 6100선 상승 출발</h3>
+                                            <span class="time">2026-04-16</span>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div id="outdate_contents" role="tabpanel" aria-labelledby="outdate" class="tab-contents" data-quick-nav="false">
+                            <ul>
+                                <li class="primary">
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_01.jpg" alt="국힘, 단체장 경선 속도..민주, 경선 내홍 지속"></div>
+                                        <div class="txt_box">
+                                            <h3>국힘, 단체장 경선 속도..민주, 경선 내홍 지속</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_02.jpg" alt="음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사"></div>
+                                        <div class="txt_box">
+                                            <h3>음식점 업주 “가스 냄새 난다”...‘부실시공’ 가능성 조사</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_03.jpg" alt="청주시선 가입자 늘어"></div>
+                                        <div class="txt_box">
+                                            <h3>청주시선 가입자 늘어</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo thumbnail"><img src="images/main/news_04.jpg" alt="지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령"></div>
+                                        <div class="txt_box">
+                                            <h3>지자체 경고 비웃는 ‘알박기 텐트’...물가 따라 캠핑장 점령</h3>
+                                            <span class="time">2026-04-14</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#none">
+                                        <div class="photo"><img src="images/main/news_05.jpg" alt="종전 협상 기대 속 코스피, 6100선 상승 출발"></div>
+                                        <div class="txt_box">
+                                            <h3>종전 협상 기대 속 코스피, 6100선 상승 출발</h3>
+                                            <span class="time">2026-04-16</span>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section class="vod">
+            <div class="tit_box" data-aos="fade-up" data-aos-anchor-placement="top-center">
+                <div class="wrapper">
+                    <strong class="subtit">VOD</strong>
+                    <h2>CJB 편성 다시보기</h2>
+                </div>
+            </div>
+            <div class="contents_box" data-aos="fade-up" data-aos-delay="100" data-aos-anchor-placement="top-center">
+                <div class="wrapper">
+                    <button class="swiper_nav prev"><span class="sr-only">이전 영상 목록</span></button>
+                    <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소-->
+                        <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소-->
+                            
+                            <!-- swiper slide -->
+                            <li class="swiper-slide">
+                                <!-- open으로 더 많은 내용 표시 -->
+                                <ul class="vod_grid">
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_01.jpg" alt="탑클래스"></div>
+                                                <span class="play-time">12:34</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">탑클래스</strong>
+                                                <h3>41화</h3>
+                                                <span class="time">2026-04-14</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_02.jpg" alt="맛과 건강을 한번에! 진천 가루쌀의 재발견"></div>
+                                                <span class="play-time">3:07</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>맛과 건강을 한번에! 진천 가루쌀의 재발견</h3>
+                                                <span class="time">2026-04-14</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_03.jpg" alt="전국 TOP 10 가요쇼"></div>
+                                                <span class="play-time">45:59</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">전국 TOP 10 가요쇼</strong>
+                                                <h3>1089회</h3>
+                                                <span class="time">2026-04-14</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_04.jpg" alt="긴급점검 아르바이트생의 내 권리 사수법"></div>
+                                                <span class="play-time">9:30</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>긴급점검 아르바이트생의 내 권리 사수법</h3>
+                                                <span class="time">2026-04-13</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_05.jpg" alt="봄을담은청주 with 청주맨"></div>
+                                                <span class="play-time">9:05</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>봄을담은청주 with 청주맨</h3>
+                                                <span class="time">2026-04-13</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_06.jpg" alt="질문 있습니다 거장의 품격"></div>
+                                                <span class="play-time">27:18</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">질문 있습니다</strong>
+                                                <h3>39회</h3>
+                                                <span class="time">2026-04-11</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_07.jpg" alt="'삶'을 준비하는 특수교육"></div>
+                                                <span class="play-time">21:59</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>'삶'을 준비하는 특수교육</h3>
+                                                <span class="time">2026-04-10</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_08.jpg" alt="이슈 인사이트"></div>
+                                                <span class="play-time">15:00</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">이슈 인사이트</strong>
+                                                <h3>84회</h3>
+                                                <span class="time">2026-04-05</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- swiper slide -->
+                            <!-- swiper slide -->
+                            <li class="swiper-slide">
+                                <ul class="vod_grid">
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_01.jpg" alt="탑클래스"></div>
+                                                <span class="play-time">12:34</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">탑클래스</strong>
+                                                <h3>41화</h3>
+                                                <span class="time">2026-04-14</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_02.jpg" alt="맛과 건강을 한번에! 진천 가루쌀의 재발견"></div>
+                                                <span class="play-time">3:07</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>맛과 건강을 한번에! 진천 가루쌀의 재발견</h3>
+                                                <span class="time">2026-04-14</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_03.jpg" alt="전국 TOP 10 가요쇼"></div>
+                                                <span class="play-time">45:59</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">전국 TOP 10 가요쇼</strong>
+                                                <h3>1089회</h3>
+                                                <span class="time">2026-04-14</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_04.jpg" alt="긴급점검 아르바이트생의 내 권리 사수법"></div>
+                                                <span class="play-time">9:30</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>긴급점검 아르바이트생의 내 권리 사수법</h3>
+                                                <span class="time">2026-04-13</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_05.jpg" alt="봄을담은청주 with 청주맨"></div>
+                                                <span class="play-time">9:05</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>봄을담은청주 with 청주맨</h3>
+                                                <span class="time">2026-04-13</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_06.jpg" alt="질문 있습니다 거장의 품격"></div>
+                                                <span class="play-time">27:18</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">질문 있습니다</strong>
+                                                <h3>39회</h3>
+                                                <span class="time">2026-04-11</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_07.jpg" alt="'삶'을 준비하는 특수교육"></div>
+                                                <span class="play-time">21:59</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>'삶'을 준비하는 특수교육</h3>
+                                                <span class="time">2026-04-10</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_08.jpg" alt="이슈 인사이트"></div>
+                                                <span class="play-time">15:00</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">이슈 인사이트</strong>
+                                                <h3>84회</h3>
+                                                <span class="time">2026-04-05</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- swiper slide -->
+                            <!-- swiper slide -->
+                            <li class="swiper-slide">
+                                <ul class="vod_grid">
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_01.jpg" alt="탑클래스"></div>
+                                                <span class="play-time">12:34</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">탑클래스</strong>
+                                                <h3>41화</h3>
+                                                <span class="time">2026-04-14</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_02.jpg" alt="맛과 건강을 한번에! 진천 가루쌀의 재발견"></div>
+                                                <span class="play-time">3:07</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>맛과 건강을 한번에! 진천 가루쌀의 재발견</h3>
+                                                <span class="time">2026-04-14</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_03.jpg" alt="전국 TOP 10 가요쇼"></div>
+                                                <span class="play-time">45:59</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">전국 TOP 10 가요쇼</strong>
+                                                <h3>1089회</h3>
+                                                <span class="time">2026-04-14</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_04.jpg" alt="긴급점검 아르바이트생의 내 권리 사수법"></div>
+                                                <span class="play-time">9:30</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>긴급점검 아르바이트생의 내 권리 사수법</h3>
+                                                <span class="time">2026-04-13</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_05.jpg" alt="봄을담은청주 with 청주맨"></div>
+                                                <span class="play-time">9:05</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>봄을담은청주 with 청주맨</h3>
+                                                <span class="time">2026-04-13</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_06.jpg" alt="질문 있습니다 거장의 품격"></div>
+                                                <span class="play-time">27:18</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">질문 있습니다</strong>
+                                                <h3>39회</h3>
+                                                <span class="time">2026-04-11</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_07.jpg" alt="'삶'을 준비하는 특수교육"></div>
+                                                <span class="play-time">21:59</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">CJB 모닝와이드</strong>
+                                                <h3>'삶'을 준비하는 특수교육</h3>
+                                                <span class="time">2026-04-10</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="vod-item">
+                                        <a href="#none">
+                                            <div class="photo_box">
+                                                <div class="photo"><img src="images/main/vod_thumbnail_08.jpg" alt="이슈 인사이트"></div>
+                                                <span class="play-time">15:00</span>
+                                            </div>
+                                            <div class="txt_box">
+                                                <strong class="category">이슈 인사이트</strong>
+                                                <h3>84회</h3>
+                                                <span class="time">2026-04-05</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- swiper slide -->
+                        </ul>
+                    </div>
+                    <button class="swiper_nav next"><span class="sr-only">다음 영상 목록</span></button>
+                    <button class="more"><span class="sr-only">영상 더 보기</span></button>
+                
+                </div>
+            </div>
+        </section>
+        <section class="program">
+            <div class="wrapper">
+                <div class="tit_box" data-aos="fade-up" data-aos-anchor-placement="top-center">
+                    <strong class="subtit">PROGRAM</strong>
+                    <h2>편성 프로그램</h2>
+                </div>
+                <div class="contents_box" data-aos="fade-up" data-aos-delay="100" data-aos-anchor-placement="top-center">
+                    <div class="tab">
+                        <ul role="radiogroup">
+                            <li id="all" role="radio" aria-checked="true" aria-controls="program_contents" class="active">
+                                <button class="tab-item"><span class="tab-item-name">전체</span><span class="sr-only"> 선택됨</span></button>
+                            </li>
+                            <li id="tue" role="radio" aria-checked="false" aria-controls="program_contents">
+                                <button class="tab-item"><span class="tab-item-name">화</span></button>
+                            </li>
+                            <li id="wed" role="radio" aria-checked="false" aria-controls="program_contents">
+                                <button class="tab-item"><span class="tab-item-name">수</span></button>
+                            </li>
+                            <li id="thu" role="radio" aria-checked="false" aria-controls="program_contents">
+                                <button class="tab-item"><span class="tab-item-name">목</span></button>
+                            </li>
+                            <li id="fri" role="radio" aria-checked="false" aria-controls="program_contents">
+                                <button class="tab-item"><span class="tab-item-name">금</span></button>
+                            </li>
+                            <li id="sat" role="radio" aria-checked="false" aria-controls="program_contents">
+                                <button class="tab-item"><span class="tab-item-name">토</span></button>
+                            </li>
+                            <li id="sun" role="radio" aria-checked="false" aria-controls="program_contents">
+                                <button class="tab-item"><span class="tab-item-name">일</span></button>
+                            </li>
+                            <li id="special" role="radio" aria-checked="false" aria-controls="program_contents">
+                                <button class="tab-item"><span class="tab-item-name">특집</span></button>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-conts">
+                        <div id="program_contents" role="region" aria-label="프로그램 목록" aria-live="polite">
+                            <div class="swiper"> <!-- 팝업의 높이와 넓이를 css에서 줄 수 있는 요소 -->
+                                <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소 -->
+                                    <li class="swiper-slide" data-day="sat">
+                                        <a href="#none">
+                                            <div class="photo"><img src="images/main/program_01.gif" alt="질문 있습니다"></div>
+                                            <h3>질문 있습니다</h3>
+                                            <span class="time">토요일 오전 9:00 격주</span>
+                                        </a>
+                                    </li>
+                                    <li class="swiper-slide" data-day="sun">
+                                        <a href="#none">
+                                            <div class="photo"><img src="images/main/program_02.gif" alt="CJB 교양강좌"></div>
+                                            <h3>CJB 스페셜 교양강좌</h3>
+                                            <span class="time">일요일 아침 8:30</span>
+                                        </a>
+                                    </li>
+                                    <li class="swiper-slide" data-day="thu fri">
+                                        <a href="#none">
+                                            <div class="photo"><img src="images/main/program_03.gif" alt="CJB 모닝와이드"></div>
+                                            <h3>CJB 모닝와이드</h3>
+                                            <span class="time">목, 금 저녁 19:50</span>
+                                        </a>
+                                    </li>
+                                    <li class="swiper-slide" data-day="thu">
+                                        <a href="#none">
+                                            <div class="photo"><img src="images/main/program_04.gif" alt="이슈 인사이트"></div>
+                                            <h3>이슈 인사이트</h3>
+                                            <span class="time">목요일 오후 18:50</span>
+                                        </a>
+                                    </li>
+                                    <li class="swiper-slide" data-day="tue">
+                                        <a href="#none">
+                                            <div class="photo"><img src="images/main/program_05.gif" alt="네모 세모 네가 모르는 세상의 모든 정보 "></div>
+                                            <h3>네모 세모</h3>
+                                            <span class="time">화요일 새벽 00:20</span>
+                                        </a>
+                                    </li>
+                                    <li class="swiper-slide" data-day="wed">
+                                        <a href="#none">
+                                            <div class="photo"><img src="images/main/program_06.gif" alt="탑클래스"></div>
+                                            <h3>탑클래스</h3>
+                                            <span class="time">수요일 오후 17:50</span>
+                                        </a>
+                                    </li>
+                                    <li class="swiper-slide" data-day="special">
+                                        <a href="#none">
+                                            <div class="photo"><img src="images/main/program_07.gif" alt="오송 첨단 바이오 컨퍼런스"></div>
+                                            <h3>오송 첨단 바이오 컨퍼런스</h3>
+                                            <span class="time">2026-01-15</span>
+                                        </a>
+                                    </li>
+                                    <li class="swiper-slide" data-day="special">
+                                        <a href="#none">
+                                            <div class="photo"><img src="images/main/program_08.gif" alt="충청북도의회 11월의 기록"></div>
+                                            <h3>다큐멘터리 충청북도의회 11월의 기록</h3>
+                                            <span class="time">2025-12-31</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="swiper_nav">
+                                <button class="prev"><span class="sr-only">이전 프로그램 목록</span></button>
+                                <button class="next"><span class="sr-only">다음 프로그램 목록</span></button>
+                            </div>
+                            <button class="more"><span class="sr-only">프로그램 더 보기</span></button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            
+        </section>
+        <section class="radio">
+            <div class="wrapper">
+                <div class="tit_box" data-aos="fade-up" data-aos-anchor-placement="top-center">
+                    <strong class="subtit">RADIO</strong>
+                    <h2>청주방송 FM 101.5</h2>
+                </div>
+                <div class="contents_box">
+                    <div class="onair" data-aos="fade-up" data-aos-delay="100" data-aos-anchor-placement="top-center">
+                        <a href="#none" class="onair_cover">
+                            <div class="photo">
+                                <img src="images/main/radio_01.jpg" alt="CJB 라디오살롱">
+                            </div>
+                        </a>
+                        <div class="txt_box">
+                            <h3><span>CJB 라디오살롱</span></h3>
+                            <p>&lt;CJB 라디오살롱&gt;은 퇴근길 청취자들에게 하루의 시간을 정리하고 오늘의 의미를 찾을 수 있도록 다양한 문화 예술적 콘텐츠를 제공합니다.</p>
+                            <span class="time">저녁 18:00 - 20:00</span>
+                            <div class="bar"><div class="gauge"></div></div>
+                        </div>
+                    </div>
+                    <div class="list" data-aos="fade-up" data-aos-delay="100" data-aos-anchor-placement="top-center">
+                        <ul>
+                            <li>
+                                <a href="#none" class="radio_cover">
+                                    <div class="photo">
+                                        <img src="images/main/radio_02.jpg" alt="굿모닝 JOY FM">
+                                    </div>
+                                    <div class="txt_box">
+                                        <h4><span>굿모닝 JOY FM</span></h4>
+                                        <p>&lt;굿모닝 JOY FM&gt;은 아침을 깨우는 뉴스 소식, 노래와 함께 활기찬 하루를 시작할 수 있도록 노력합니다.</p>
+                                        <span class="time">오전 6:00 - 7:00</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#none" class="radio_cover">
+                                    <div class="photo">
+                                        <img src="images/main/radio_03.jpg" alt="최지현의 11시엔 OST">
+                                    </div>
+                                    <div class="txt_box">
+                                        <h4><span>최지현의 11시엔 OST</span></h4>
+                                        <p>&lt;최지현의 11시엔 OST&gt;에서는 영화의 숨결을 더하는 영화의 숨은 보석, 영화 OST를 전달합니다.</p>
+                                        <span class="time">오전 11:00 - 12:00</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#none" class="radio_cover">
+                                    <div class="photo">
+                                        <img src="images/main/radio_04.jpg" alt="CJB JOY FM 의학상식">
+                                    </div>
+                                    <div class="txt_box">
+                                        <h4><span>CJB JOY FM 의학상식</span></h4>
+                                        <p>&lt;CJB JOY FM 의학상식&gt;은 청취자 여러분께 다양한 의학 정보와 일상에서 접할 수 있는 건강 문제에 대한 정보를 제공합니다.</p>
+                                        <span class="time">비정기</span>
+                                        
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#none" class="more">
+                                    <span>더보기</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="notice">
+            <div class="wrapper">
+                <div class="tit_box">
+                    <strong class="subtit">NOTICE</strong>
+                    <h2>공지사항</h2>
+                </div>
+                <div class="contents_box">
+                    <div class="swiper">
+                        <ul class="swiper-wrapper"> <!-- 각 팝업 콘텐츠를 감싸는 요소 -->
+                            <li class="swiper-slide recruit">
+                                <a href="#none">
+                                    <strong>RECRUIT</strong>
+                                    <h3>CJB 청주방송 육아휴직 대체자 채용 모집 안내</h3>
+                                    <p>4월 13일부터 CJB 청주방송 육아휴직 대체자를 모집합니다.</p>
+                                    <span class="time">2026-04-10</span>
+                                </a>
+                            </li>
+                            <li class="swiper-slide event">
+                                <a href="#none">
+                                    <strong>EVENT</strong>
+                                    <h3>2026 대니초 로맨틱 코미디 청주공연 안내</h3>
+                                    <p>스탠드업 코미디언 대니초의 단독공연 &lt;로맨틱 코메디&gt;가 청주 CJB미디어센터 에덴 아트홀에서 5월 16일과 17일, 이틀간 진행합니다.</p>
+                                    <span class="time">2026-04-10</span>
+                                </a>
+                            </li>
+                            <li class="swiper-slide event">
+                                <a href="#none">
+                                    <strong>EVENT</strong>
+                                    <h3>2026 청남대 재즈토닉 페스티벌</h3>
+                                    <p>5월 23일부터 24일까지 청남대에서 2026 청남대 재즈토닉 페스티벌을 진행합니다.</p>
+                                    <span class="time">2026-04-10</span>
+                                </a>
+                            </li>
+                            <li class="swiper-slide recruit">
+                                <a href="#none">
+                                    <strong>RECRUIT</strong>
+                                    <h3>CJB 청주방송 주조정실 전문MD 및 광고직 모집안내</h3>
+                                    <p>12월 24일부터 CJB 주조정실 전문 MD 및 광고직 인원을 모집합니다.</p>
+                                    <span class="time">2025-12-23</span>
+                                </a>
+                            </li>
+                            <li class="swiper-slide event">
+                                <a href="#none">
+                                    <strong>EVENT</strong>
+                                    <h3>2025 송년음악회 행사 안내</h3>
+                                    <p>12월 11일, CJB미디어센터에서 &lt;청주시민을 위한 2025송년음악회&gt;를 진행합니다. 주요 출연진은 손빈아, 추혁진, 남궁진, 장혜리입니다.</p>
+                                    <span class="time">2025-11-27</span>
+                                </a>
+                            </li>
+                            <li class="swiper-slide event">
+                                <a href="#none">
+                                    <strong>EVENT</strong>
+                                    <h3>Super concert - X : 레전드의 귀환 행사 안내</h3>
+                                    <p>12월 20일 오후 3시 청주 오스코에서 90·00년대 레전드들의 무대, &lt;Super concert - X : 레전드의 귀환 행사&gt; 콘서트를 진행합니다.</p>
+                                    <span class="time">2025-11-05</span>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                    <div class="swiper_nav">
+                        <button class="prev"><span class="sr-only">이전 공지사항 목록</span></button>
+                        <button class="next"><span class="sr-only">다음 공지사항 목록</span></button>
+                    </div>
+                </div>
+                <button class="more"><span>더보기</span></button>
+
+            </div>
+        </section>
+        <section class="banner">
+            <h2 class="sr-only">배너 구간</h2>
+            <div class="wrapper">
+                <div class="report">
+                    <h3>CJB뉴스는 여러분과 함께 만들어갑니다.</h3>
+                    <ul>
+                        <li class="report_link">
+                            <a href="#none"><span>제보하기</span></a>
+                        </li>
+                        <li class="sms_report">
+                            <a href="#none"><span>문자 제보</span></a>
+                        </li>
+                        <li class="kakao_report">
+                            <a href="#none"><span>카카오톡</span></a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="social">
+                    <ul>
+                        <li><a href="#none"><span>네이버 뉴스</span></a></li>
+                        <li class="youtube"><a href="#none"><span>CJB NEWS</span></a></li>
+                        <li><a href="#none"><span>다음 뉴스</span></a></li>
+                        <li class="youtube"><a href="#none"><span>CJB 엔터</span></a></li>
+                    </ul>
+                </div>
+                <a href="#none" class="media_center">
+                    <img src="images/main/banner_media_center.jpg" alt="문화와 예술이 살아 숨쉬는 곳! CJB 미디어센터 바로가기">
+                </a>
+                <div class="advertise">
+                    <div class="advertise_swiper">
+                        <div class="swiper">
+                            <ul class="swiper-wrapper">
+                                <li class="swiper-slide">
+                                    <a href="#none" class="photo">
+                                        <img src="images/main/banner_ad_01.gif" alt="한국전기공사협회">
+                                    </a>
+                                </li>
+                                <li class="swiper-slide">
+                                    <a href="#none" class="photo">
+                                        <img src="images/main/banner_ad_02.gif" alt="CHEONGJU TECHNOPOLIS (주)청주테크노폴리스">
+                                    </a>
+                                </li>
+                                <li class="swiper-slide">
+                                    <a href="#none" class="photo">
+                                        <img src="images/main/banner_ad_03.gif" alt="신한은행">
+                                    </a>
+                                </li>
+                                <li class="swiper-slide">
+                                    <a href="#none" class="photo">
+                                        <img src="images/main/banner_ad_04.gif" alt="광고·협찬 안내 043-279-3940">
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="swiper_util">
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper_nav">
+                            <button class="prev"><span class="sr-only">이전 광고</span></button>
+                            <button class="next"><span class="sr-only">다음 광고</span></button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="f_nav">
+            <div class="wrapper">
+                <ul>
+                    <li><a href="#none">CJB소개</a></li>
+                    <li><a href="#none">편성표</a></li>
+                    <li><a href="#none">방송편성규약</a></li>
+                    <li><a href="#none">윤리경영</a></li>
+                    <li><a href="#none">주요재무사항</a></li>
+                    <li><a href="#none">이용약관</a></li>
+                    <li><a href="#none">광고안내</a></li>
+                    <li><a href="#none">사내게시판</a></li>
+                    <li class="privacy"><a href="#none">개인정보처리방침</a></li>
+                </ul>
+            </div>
+            
+        </div>
+        <div class="f_info">
+            <div class="wrapper">
+                <div class="photo"><img src="images/layout/logo_footer.svg" alt="CJB"></div>
+                <ul>
+                    <li><address>[28654] 충청북도 청주시 서원구 사운로 59-1</address></li>
+                    <li><span>대표 황현구</span></li>
+                    <li><span>대표전화: <a href="tel:0432657000">043-265-7000</a></span></li>
+                    <li><span>제보전화: <a href="tel:0432712000">043-271-2000~1</a></span></li>
+                    <li><span>FAX: <a href="tel:0432657012">043-265-7012</a></span></li>
+                </ul>
+
+            </div>
+        </div>
+        <div class="copyright">
+            <div class="wrapper">
+                © CJB.CO.KR All rights reserved.<br>
+                본 웹사이트에 게시된 이메일 주소가 자동수집되는 것을 거부하며, 이를 위반시 정보통신망법에 의해 처벌됨을 유념하시기 바랍니다.
+            </div>
+        </div>
+
+    </footer>
+</body>
+</html>
