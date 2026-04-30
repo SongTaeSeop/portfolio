@@ -266,8 +266,8 @@ $(document).ready(function() {
     swiper_overflow_check(program_swiper, $('.program .swiper'), 'drag');
 
     $(window).on('pointermove mousemove touchmove', function(e){  /* html cursor가 마우스 포인터를 따라다니게 하는 값 */
-        $('.cursor').css('left', e.pageX + 'px');
-        $('.cursor').css('top', e.pageY + 'px');
+        $('.cursor').css('left', e.clientX + 'px');
+        $('.cursor').css('top', e.clientY + 'px');
     });
 
     $('.program .swiper').hover(function() { /* 특정한 요소에 마우스를 올렸을때만 on 클래스 주기 */

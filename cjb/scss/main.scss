@@ -11,7 +11,7 @@
 }
 
 .cursor { 
-	position: absolute;  /* 반드시 absolute여야 하고 위치는 jquery에서 적용 시킴 */
+	position: fixed;  /* 반드시 absolute여야 하고 위치는 jquery에서 적용 시킴 */
     z-index: 110;
 	transform: translate(-50%, -50%); /* 커서 위치 조정 */
 	pointer-events: none; /* 생성된 cursor에 마우스 오버 이벤트를 주지 않기 - 이걸 주지 않으면 cursor에 마우스가 오버된 것으로 인식되어 하단 요소가 클릭되지 않음 */
