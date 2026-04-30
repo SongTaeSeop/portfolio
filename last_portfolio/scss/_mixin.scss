@@ -128,7 +128,7 @@
   left: 0;
   top: 0;
   z-index: 100;
-  background-color: var.$color-tit;
+  background-color: var.$color-text;
   color: var.$white;
   width: 100%;
   height: 2em;
@@ -146,7 +146,6 @@
     position: relative;
     display: inline;
     background-image: linear-gradient(function.rgba-mix(var.$tomato, .2) 0%, function.rgba-mix(var.$tomato, .2) 100%);
-    background-size: 100% 65%;
     background-repeat: no-repeat;
     background-position: left bottom -.15em;
   }

@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="last_portfolio/js/jquery-3.7.1.min.js"></script>
     <script src="last_portfolio/js/type-hangul.bundle.js"></script>
     <script src="last_portfolio/js/clipboard.min.js"></script>
@@ -12,32 +14,42 @@
     <title>송태섭 포트폴리오</title>
 </head>
 <body>
+    <a href="#spec" class="skip-link">본문 바로가기</a>
+    <div class="cursor">
+    </div>
     <div id="wrap">
         <section class="visual">
             <div class="wrapper">
                 <div class="bg"></div>
                 <div class="fg">
                     <div class="photo"><img src="last_portfolio/images/visual_bg.jpg" alt="책상 위 노트북과 커피"></div>
-                    <div class="tit_box">
+
+                    <div class="tit_box" data-aos="fade-left" data-aos-anchor-placement="top">
+                        <div class="bio">
+                            <ul>
+                                <li><a href="tel:01076561544">010-7656-1544</a></li>
+                                <li><a href="mailto:xotjq237@gmail.com">xotjq237@gmail.com</a></li>
+                            </ul>
+                        </div>
                         <h1>송태섭의<br>
                             포트폴리오
                         </h1>
-                        <p><span class="visual_text">나를 위한</span><br>
+                        <p><span class="visual_text">모두를 위한</span><br>
                             웹페이지를 설계합니다
                         </p>
                     </div>
                 </div>
-                <span class="bg_tit">PORTFOLIO</span>
+                <span class="bg_tit" data-aos="fade-right" data-aos-anchor-placement="top" data-aos-delay="400">PORTFOLIO</span>
                 <button class="scroll"><span>아래로 스크롤</span></button>
             </div>
         </section>
-        <section class="spec">
+        <section id="spec" class="spec">
             <div class="wrapper">
                 <div class="tit_box">
                     <h2>
                         변화에 두려움 없이 <br>
-                        늘 <span class="emphasis">새로움에 도전</span>하며 <br>
-                        <span class="emphasis">모두에게 동일한</span> 웹 경험을 전달하겠습니다
+                        늘 <span class="emphasis" data-aos="emphasis-draw" data-aos-easing=emphasized  data-aos-offset="-150" data-aos-anchor-placement="top-center">새로움에 도전</span>하며 <br>
+                        <span class="emphasis" data-aos="emphasis-draw" data-aos-easing=emphasized  data-aos-offset="-150" data-aos-anchor-placement="top-center">모두에게 동일한</span> 웹 경험을 전달하겠습니다
                     </h2>
                 </div>
                 <div class="list">
@@ -90,7 +102,7 @@
                         </li>
                     </ul>
                 </div>
-                <span class="bg_tit">SPECIFICATION</span>
+                <span class="bg_tit" data-aos="fade-right" data-aos-anchor-placement="middle" data-aos-delay="400">SPECIFICATION</span>
             </div>
         </section>
         <section class="showcase">
@@ -109,7 +121,10 @@
                         <div class="list">
                             <div class="item">
                                 <h3>개요</h3>
-                                <p>한국미술역사관은 한국의 다양한 미술가들의 작품을 온라인에 전시하는 사이버 전시장으로, <span class="emphasis">단순하고 절제된 환경</span>에서 다양한 형태의 작품을 전면으로 내세울 수 있도록 개편하였다.</p>
+                                <p>한국미술역사관은 한국의 다양한 미술가들의 작품을 온라인에 전시하는 사이버 전시장으로, 
+                                    <span class="emphasis" data-aos="emphasis-draw" data-aos-easing=emphasized  data-aos-offset="-150" data-aos-anchor-placement="top-center">
+                                        단순하고 절제된 환경</span>에서 다양한 형태의 작품을 
+                                        전면으로 내세울 수 있도록 개편하였습니다.</p>
                             </div>
                             <div class="item">
                                 <h3>작업 기간</h3>
@@ -118,8 +133,9 @@
                             <div class="item">
                                 <h3>주요 색상</h3>
                                 <div class="color_list">
-                                    <button data-clipboard-text="#111111" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
-                                    <button data-clipboard-text="#EFEFEF"><span class="sr-only">색상 복사 버튼</span></button>
+                                    <!-- click하면 copied 클래스 추가, 아이콘을 서서히 지움-->
+                                    <div class="color_button_wrapper"><button data-clipboard-text="#111111" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button></div>
+                                    <div class="color_button_wrapper"><button data-clipboard-text="#EFEFEF"><span class="sr-only">색상 복사 버튼</span></button></div>
                                 </div>
                             </div>
                             <div class="button-container">
@@ -142,9 +158,11 @@
                                 <h3>개요</h3>
                                 <p>홀커피는 카페 창업을 원하는 예비 점주들에게 
                                     홀커피 프렌차이즈에 대한 소개와 창업 문의를 받는 
-                                    목적의 웹페이지이다. <span class="emphasis">한 페이지</span>에서 창업에 관련된 
+                                    목적의 웹페이지입니다. 
+                                    <span class="emphasis" data-aos="emphasis-draw" data-aos-easing=emphasized  data-aos-offset="-150" data-aos-anchor-placement="top-center">한 페이지</span>에서 창업에 관련된 
                                     정보를 찾을 수 있도록 개편하였으며, 탐색이 쉽도록 
-                                    주요 <span class="emphasis">섹션별 바로가기</span>를 헤더로 구현하였다.</p>
+                                    주요 <span class="emphasis" data-aos="emphasis-draw" data-aos-easing=emphasized  data-aos-offset="-150" data-aos-anchor-placement="top-center">
+                                        섹션별 바로가기</span>를 헤더로 구현하였습니다.</p>
                             </div>
                             <div class="item">
                                 <h3>작업 기간</h3>
@@ -153,9 +171,9 @@
                             <div class="item">
                                 <h3>주요 색상</h3>
                                 <div class="color_list">
-                                    <button data-clipboard-text="#4B2E26" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
-                                    <button data-clipboard-text="#F5F2EB"><span class="sr-only">색상 복사 버튼</span></button>
-                                    <button data-clipboard-text="#393F31" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
+                                    <div class="color_button_wrapper"><button data-clipboard-text="#4B2E26" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button></div>
+                                    <div class="color_button_wrapper"><button data-clipboard-text="#F5F2EB"><span class="sr-only">색상 복사 버튼</span></button></div>
+                                    <div class="color_button_wrapper"><button data-clipboard-text="#393F31" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button></div>
                                 </div>
                             </div>
                             <div class="button-container">
@@ -177,9 +195,9 @@
                             <div class="item">
                                 <h3>개요</h3>
                                 <p>CJB 청주방송은 청주를 포함한 충북의 소식을 전달하는 뉴스와 
-                                    자체 편성 프로그램을 제작하는 방송사이다. 
-                                    기존 웹페이지의 다시보기 콘텐츠를, 사용자에게 <span class="emphasis">익숙한 
-                                    뉴스와 동영상 사이트의 디자인</span>으로 개편하였다.</p>
+                                    자체 편성 프로그램을 제작하는 방송사입니다. 
+                                    기존 웹페이지의 다시보기 콘텐츠를, 사용자에게 <span class="emphasis" data-aos="emphasis-draw" data-aos-easing=emphasized  data-aos-offset="-150" data-aos-anchor-placement="top-center">익숙한 
+                                    뉴스와 동영상 사이트의 디자인</span>으로 개편하였습니다.</p>
                             </div>
                             <div class="item">
                                 <h3>작업 기간</h3>
@@ -188,9 +206,9 @@
                             <div class="item">
                                 <h3>주요 색상</h3>
                                 <div class="color_list">
-                                    <button data-clipboard-text="#00072C" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
-                                    <button data-clipboard-text="#003399" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
-                                    <button data-clipboard-text="#4239C7" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button>
+                                    <div class="color_button_wrapper"><button data-clipboard-text="#00072C" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button></div>
+                                    <div class="color_button_wrapper"><button data-clipboard-text="#003399" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button></div>
+                                    <div class="color_button_wrapper"><button data-clipboard-text="#4239C7" class="dark_bg"><span class="sr-only">색상 복사 버튼</span></button></div>
                                 </div>
                             </div>
                             <div class="button-container">
@@ -206,11 +224,12 @@
             </div>
 
         </section>
-        <section class="thankyou">
+        <section class="thankyou" data-aos="moon-up" data-aos-offset="300" data-aos-anchor-placement="top-center">
             <div class="wrapper">
                 <div class="tit_box">
-                    <strong>THANK YOU!</strong>
-                    <h3>감사합니다!</h3>
+                    <div class="photo"><img src="last_portfolio/images/thankyou_text.svg" alt="Thank You"></div>
+                    <!-- <strong>THANK YOU</strong> -->
+                    <h3>감사합니다</h3>
                 </div>
                 <div class="contact">
                     <h3>CONTACT</h3>
@@ -219,7 +238,7 @@
                         <li><a href="mailto:xotjq237@gmail.com">xotjq237@gmail.com</a></li>
                     </ul>
                 </div>
-                <button class="top">TOP</button>
+                <button class="top"><span>TOP</span></button>
             </div>
         </section>
     </div>

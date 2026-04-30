@@ -5,24 +5,12 @@
 @use "function";
 @use "mixin";
 
-@keyframes float {
-    0% {
-        transform: translateY(-3px);
-    }
-    50% {
-        transform: translateY(3px);
-    }
-    100% {
-        transform: translateY(-3px);        
-    }
-}
-
 @keyframes local_nav_active_spin {
     0% {
-        transform: translate(0, -50%) rotate(0);
+        transform: translate(50%, -50%) rotate(0);
     }
     100% {
-        transform: translate(0, -50%) rotate(360deg);
+        transform: translate(50%, -50%) rotate(-360deg);
     }
 }
 
@@ -51,47 +39,76 @@
     }
 }
 
-@keyframes emphasis_draw {
-    0% {
-        background-size: 0 65%;
-    }
-    100% {
-        background-size: 100% 65%;
-    }
+[data-aos-easing=emphasized] {
+    transition-timing-function: linear(0 0%, 0 1.8%, 0.01 3.6%, 0.03 6.35%, 0.07 9.1%, 0.13 11.4%, 0.19 13.4%, 0.27 15%, 0.34 16.1%, 0.54 18.35%, 0.66 20.6%, 0.72 22.4%, 0.77 24.6%, 0.81 27.3%, 0.85 30.4%, 0.88 35.1%, 0.92 40.6%, 0.94 47.2%, 0.96 55%, 0.98 64%, 0.99 74.4%, 1 86.4%, 1 100%) !important;
+}
+
+[data-aos="emphasis-draw"] {
+    background-size: 0 65%;
+  &.aos-animate {
+    background-size: 100% 65%;
+  }
+}
+
+[data-aos="moon-up"] {
+    background-position: bottom -100vh center;
+  &.aos-animate {
+    background-position: bottom -80vh center;
+  }
+}
+
+.skip-link {
+    @include mixin.skip-link;
+}
+
+.cursor {
+    position: fixed;
+    z-index: 110;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    width: 256px;
+    height: 256px;
+    border-radius: 50%;
+    background: radial-gradient(circle,rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0) 50%);
 }
 
 
 
 .visual {
-    background-color: var.$whitish;
     height: 100vh;
+    position: fixed;
+    top: 0;
+    z-index: -1;
+    width: 100%;
     .wrapper {
         position: relative;
         height: 100%;
         .bg {
             position: absolute;
             right: 0;
-            top: 10vh;
-            width: calc(100% - 12px);
+            top: 8vh;
+            width: calc(100% - 24px);
             height: 80vh;
-            background-color: var.$main_blue;
+            background-color: var.$main-blue2;
         }
         .fg {
             position: absolute;
             left: 0;
-            top: calc(10vh + 12px);
+            top: calc(8vh + 24px);
             z-index: 10;
-            width: calc(100% - 12px);
-            height: calc(80vh - 12px);
-            background-color: var.$main_blue;
+            width: calc(100% - 24px);
+            height: calc(80vh - 24px);
+            background-color: var.$main-blue2;
             .photo {
                 width: 957px;
-                height: calc(80vh - 12px);
+                height: calc(80vh - 24px);
                 overflow: hidden;
-                .img {
+                img {
                     @include mixin.photo_img(cover);
+                    filter: saturate(0);
                 }
             }
+
             .tit_box {
                 position: absolute;
                 right: 0;
@@ -99,10 +116,29 @@
                 width: 562px;
                 background-color: var.$white;
                 padding: 65px 0 68px 60px;
+                border-radius: 16px;
+                .bio {
+                    position: absolute;
+                    left: 122px;
+                    top: -120px;
+                    width: calc(100% - 122px);
+                    ul {
+                        @include mixin.flex-justify(flex-start, flex-start);
+                        flex-direction: column;
+                        gap: 6px 0;
+                        li a {
+                            font-size: var.$size-level3;
+                            color: function.rgba-mix(var.$white ,.8);
+                            &:hover {
+                                text-decoration: underline;
+                            }
+                        }
+                    }
+                }
                 h1 {
                     @include mixin.head;
                     font-size: var.$size-level1;
-                    color: var.$main_blue2;
+                    color: var.$main-blue;
                 }
                 p {
                     @include mixin.head;
@@ -123,24 +159,26 @@
             z-index: 1;
             font-size: 180px;
             line-height: .9;
-            color: var.$whitish;
-            @include mixin.text-stroke(var.$white);
+            color: var.$white;
+            @include mixin.text-stroke(var.$emphasis_white);
+            pointer-events: none;
         }
         .scroll {
             display: block;
             position: absolute;
 
             right: 0;
-            bottom: 52px;
-            padding: 0 34px 0 0;
+            bottom: 27px;
+            padding: 13px 0;
             span {
+                padding: 12px 44px 12px 10px;
                 position: relative;
                 display: block;
-                animation: float 2s linear 0s infinite;
+                transition: transform .3s;
                 &::after {
                     content: "";
                     position: absolute;
-                    right: -34px;
+                    right: 10px;
                     top: 50%;
                     transform: translateY(-50%);
                     width: 20px;
@@ -149,12 +187,20 @@
                     @include mixin.icon-svg(contain);
                 }
             }
+            &:hover span {
+                background-color: function.rgba-mix(var.$blackish, .08);
+                border-radius: 100vh;
+                transform: translateY(9px);
+            }
         }
     }
 }
 
 .spec {
-    margin: 188px 0 0 0;
+    margin: 100vh 0 0 0;
+    padding: 188px 0 188px 0;
+    background-color: var.$white;
+    box-shadow: 0 -2px 4px 0 function.rgba-mix(var.$black, .08);
     .wrapper {
         position: relative;
         .tit_box {
@@ -170,13 +216,14 @@
                 width: 270px;
                 height: 572px;
                 padding: 122px 30px 0 30px;
-                background: linear-gradient(0deg, function.rgba-mix(var.$whitish, 0) 0%, var.$whitish 100%);
+                background-image: linear-gradient(0deg, function.rgba-mix(var.$whitish, 0) 0%, var.$whitish 100%);
                 border-radius: 100vh 100vh 0 0;
+                transition: transform .3s;
                 h3 {
                     @include mixin.head;
                     text-align: center;
                     font-size: var.$size-level2;
-                    color: var.$main_blue;
+                    color: var.$main-blue;
                     margin: 0 0 36px 0;
                 }
                 &> li ul.depth2 {
@@ -197,11 +244,18 @@
                         margin: 12px 0 0 0;
                     }
                 }
+                &:active {
+                    filter: brightness(.98);
+                }
             }
             $translate_y: -36px;
             @for $i from 1 to 4 {
                 ul.depth1:nth-child(#{$i}) {
                     transform: translateY($translate_y * ($i - 1));
+                }
+                
+                ul.depth1:nth-child(#{$i}):hover {
+                    transform: translateY($translate_y * ($i - 1) - 9px);
                 }
             }
         }
@@ -215,13 +269,13 @@
             font-size: 180px;
             line-height: .9;
             color: var.$white;
-            @include mixin.text-stroke(var.$whitish);        
+            @include mixin.text-stroke(var.$emphasis_white);
+            pointer-events: none;   
         }
     }
 }
 
 .showcase {
-    margin: 188px 0 0 0;
     background-color: #fff;
     transition: background-color .6s;
     .local_nav {
@@ -233,11 +287,16 @@
         ol {
             @include mixin.flex-justify(space-between, center);
             text-align: center;
+            @include mixin.border(var.$white);
+            border-width: 1px 0;
             li {
-                width: calc(100% / 3);
+                max-width: calc(100% / 3);
                 @include mixin.border(var.$white);
-                border-width: 1px 1px 1px 0;
+                border-width: 0 1px 0 0;
                 z-index: 1;
+                flex-grow: 1;
+                transition: flex-grow .3s, max-width .3s;
+                overflow: hidden;
                 a {
                     display: block;
                     position: relative;
@@ -245,13 +304,12 @@
                     @include mixin.head;
                     font-size: var.$size-level2;
                     line-height: 3em;
-                    transition: color .3s;
                     span {
                         position: relative;
                         &::after {
                             content: "";
                             position: absolute;
-                            right: 110%;
+                            right: 50%;
                             top: 50%;
                             z-index: -1;
                             pointer-events: none;
@@ -259,20 +317,31 @@
                             height: 0;
                             background-image: var.$local_nav-active;
                             @include mixin.icon-svg(contain);
-                            animation: local_nav_active_spin 6s linear 0s infinite;
-                            transition: width .6s ease, height .6s ease;
+                            animation: local_nav_active_spin 12s linear 0s infinite;
+                            transition: width .3s ease, height .3s ease, opacity .3s ease;
+                            opacity: 1;
                         }
                     }
                 }
                 &:last-child {
-                    border-width: 1px 0 1px 0;
+                    border-width: 0;
                 }
                 &.active {
+                    max-width: 100%;
+                    flex-grow: 3;
                     a {
                         span::after {
-                            width: 64px;
-                            height: 64px;
+                            width: 384px;
+                            height: 384px;
+                            opacity: 1;
                         }
+                    }
+                }
+                &:not(.active):hover {
+                    a span:after {
+                        width: 128px;
+                        height: 128px;
+                        opacity: 1;
                     }
                 }
             }
@@ -281,7 +350,7 @@
     .showcase_item {
         // padding: 237px 0 180px 0;
         .showcase_wrapper {
-            @include mixin.flex-justify(flex-start, center);
+            @include mixin.flex-justify(center, center);
             height: 120vh;
             gap: 0 24px;
             .txt_box {
@@ -314,40 +383,60 @@
                             color: var.$blackish;
                         }
                         p {
-                            word-break: normal;
+                            // word-break: normal;
                             @include mixin.emphasis;
                         }
                         .color_list {
                             @include mixin.flex-justify(flex-start, flex-start);
                             gap: 0 24px;
-                            button {
-                                display: block;
-                                position: relative;
+                            .color_button_wrapper {
                                 width: 64px;
                                 height: 64px;
                                 border-radius: 16px;
+                                overflow: hidden;
                                 @include mixin.border(var.$gray);
                                 border-width: 1px;
-                                &::after {
-                                    content: "";
-                                    position: absolute;
-                                    left: 50%;
-                                    top: 50%;
-                                    width: 20px;
-                                    height: 20px;
-                                    transform: translate(-50%, -50%);
-                                    background-image: var.$icon-copy;
-                                    @include mixin.icon-svg(contain);
-                                    pointer-events: none;
-                                    display: none;
-                                    transition: opacity .3s;
-                                }
-                                &.dark_bg::after {
-                                    background-image: var.$icon-copy-w;
-                                }
-                                &:hover::after {
+                                transition: border-radius .3s;
+                                button {
                                     display: block;
+                                    position: relative;
+                                    width: 100%;
+                                    height: 100%;
+                                    &::after {
+                                        content: "";
+                                        position: absolute;
+                                        left: 50%;
+                                        top: 50%;
+                                        width: 20px;
+                                        height: 20px;
+                                        transform: translate(-50%, -50%);
+                                        background-image: var.$icon-copy;
+                                        @include mixin.icon-svg(contain);
+                                        pointer-events: none;
+                                        display: none;
+                                        transition: opacity .7s;
+                                    }
+                                    &.dark_bg::after {
+                                        background-image: var.$icon-copy-w;
+                                    }
+                                    &.copied {
+                                        &::after {
+                                            background-image: var.$icon-check;
+                                            opacity: 0;
+                                        }
+                                        &.dark_bg::after {
+                                            background-image: var.$icon-check-w;
+                                        }
+                                    }
                                 }
+                                
+                                &:hover{
+                                    border-radius: 50%;
+                                    button::after {
+                                        display: block;
+                                    }
+                                }
+
                             }
                         }
                     }
@@ -380,9 +469,9 @@
                             none,
                             var.$white);
                             cursor: pointer;
-                            animation: btn_painted_backword 0.3s steps(29) forwards;
+                            animation: btn_painted_backword .3s steps(29) 0s normal forwards;
                             &:hover {
-                                animation: btn_painted 0.3s steps(29) forwards;
+                                animation: btn_painted .3s steps(29) 0s normal forwards;
                             }
                         }
                     }
@@ -395,8 +484,16 @@
                 overflow: hidden;
                 img {
                     @include mixin.photo_img(contain);
+                    transition: transform .3s, filter .3s;
+                }
+                &:hover {
+                    img {
+                        transform: scale3d(.98, .98, 1) translateX(1%);;
+                        filter: brightness(1.05) contrast(.85);
+                    }
                 }
             }
+            
         }
         &#wholecoffee {
             .showcase_wrapper {
@@ -459,19 +556,26 @@
 .thankyou {
     background-color: var.$blackish;
     color: var.$white;
-    padding: 271px 0 94px 0;
+    padding: 271px 0 85px 0;
+    background-image: url(../images/thankyou_moon.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
     .wrapper {
         position: relative;
-        height: 100vh;
+        @include mixin.flex-justify(center, center);
+        flex-direction: column;
+        height: calc(100vh - 356px);
         .tit_box {
             @include mixin.head;
             text-align: center;
             margin: 0 0 219px 0;
-            strong {
-                display: inline-block;
-                font-size: var.$size-level1;
-                color: var.$emphasis_white;
+            .photo {
+                width: 340px;
+                overflow: hidden;
                 margin: 0 0 19px 0;
+                img {
+                    @include mixin.photo_img(contain);
+                }
             }
             h3 {
                 font-size: var.$size-level1-1;
@@ -480,7 +584,7 @@
         .contact {
             position: absolute;
             left: 0;
-            bottom: 85px;
+            bottom: 25px;
             h3 {
                 @include mixin.head;
                 display: inline-block;
@@ -490,23 +594,37 @@
             }
             ul li {
                 font-size: var.$size-level3;
+                a:hover {text-decoration: underline;}
             }
         }
         .top {
             position: absolute;
             right: 0;
             bottom: 0;
-            padding: 10px 34px 10px 10px;
-            &::after {
-                content: "";
-                position: absolute;
-                right: 0;
-                top: 50%;
-                transform: translateY(-50%);
-                width: 20px;
-                height: 20px;
-                background-image: var.$icon-arrow-top;
-                @include mixin.icon-svg(contain);
+            padding: 13px 0;
+            span {
+                display: block;
+                position: relative;
+                transition: transform .3s;
+                padding: 12px 44px 12px 10px;
+                &::after {
+                    content: "";
+                    position: absolute;
+                    right: 10px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    width: 20px;
+                    height: 20px;
+                    background-image: var.$icon-arrow-top;
+                    @include mixin.icon-svg(contain);
+                }
+            }
+            &:hover {
+                span {
+                    background-color: function.rgba-mix(var.$whitish, .04);
+                    border-radius: 100vh;
+                    transform: translateY(-9px);
+                }
             }
         }
     }
