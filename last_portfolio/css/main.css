@@ -2187,7 +2187,7 @@ body {
   height: 100%;
   padding: 0.4375em 1.1875em;
   background: #000;
-  mask: url("../images/urban-sprite.png");
+  mask: url("../images/urban-sprite.gif");
   mask-size: 3000% 100%;
   border: none;
   color: #fff;
